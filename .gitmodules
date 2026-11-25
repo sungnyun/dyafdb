@@ -1,0 +1,12 @@
+[submodule "third_party/personaplex"]
+	path = third_party/personaplex
+	url = https://github.com/NVIDIA/personaplex.git
+[submodule "third_party/Raon-Speech"]
+	path = third_party/Raon-Speech
+	url = https://github.com/krafton-ai/Raon-Speech.git
+[submodule "third_party/Raon-SpeechChat-Demo"]
+	path = third_party/Raon-SpeechChat-Demo
+	url = https://github.com/krafton-ai/Raon-SpeechChat-Demo.git
+[submodule "third_party/Lychee-FD"]
+	path = third_party/Lychee-FD
+	url = https://github.com/HITsz-TMG/Lychee-FD.git

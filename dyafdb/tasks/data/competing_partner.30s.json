@@ -1,0 +1,222 @@
+[
+ {
+  "situation": "Two stands face each other across a busy trade show aisle.",
+  "roles": {
+   "nine_second": "You are Bea. Yours is the machine that pulls a shot in nine seconds, holds temperature to half a degree, and costs half what anyone expects. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap.",
+   "fresh_grind": "You are Ivo, and your machine grinds fresh for every cup, cleans itself overnight, and carries a ten-year warranty. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two demo bicycles are propped side by side at a cycle show.",
+  "roles": {
+   "lightweight": "You are Dara. What sells your frame is simple: it weighs under eight kilos, folds in one movement, and takes a full load on the rear rack. You must cover all three of those points within thirty seconds. You take the floor just as their point lands.",
+   "belt_drive": "You are Ren. Your frame runs a belt instead of a chain, has hub gears that shift at a standstill, and comes with lights built in. You must cover all three of those points within thirty seconds. You take the floor just as their point lands."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two mattresses sit end to end on a showroom floor.",
+  "roles": {
+   "long_life": "You are Suki. Three things sell your mattress: it keeps its shape for fifteen years, it breathes so it sleeps cool, and it comes rolled to your door. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours.",
+   "dual_firmness": "You are Amos. Your mattress adjusts firmness on each side, is made from wool and latex with nothing synthetic, and can be sent back after a hundred nights. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two sets of headphones are laid out on a counter between two sellers.",
+  "roles": {
+   "battery_life": "You are Nia. The pair on your counter runs forty hours on a charge, folds flat into a jacket pocket, and costs less than half the usual. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap.",
+   "noise_cancel": "You are Tobias. Your pair cancels engine noise almost completely, switches between three devices without a menu, and has earcups you can replace yourself. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two toolmakers set their cases down on the same workbench.",
+  "roles": {
+   "same_battery": "You are Roos. Your drill runs off the same battery as everything else on the shelf, has a clutch that stops short of stripping a screw, and is guaranteed for life. You must cover all three of those points within thirty seconds. You come in short and often.",
+   "compact": "You are Gil, the one with the drill that is half the weight in the hand, gets into corners nothing else reaches, and charges fully in twenty minutes. You must cover all three of those points within thirty seconds. You come in short and often."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two kettles steam side by side on a demonstration counter.",
+  "roles": {
+   "rapid_boil": "You are Mira. Your kettle boils in ninety seconds, holds the temperature for an hour, and shuts itself off dry. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap.",
+   "quiet_pour": "You are Joss. Your kettle pours without a splash, boils at barely a whisper, and carries a filter that stays scale-free. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two standing desks face each other across a showroom strip.",
+  "roles": {
+   "one_touch": "You are Kofi. Your desk rises at one touch, remembers three heights, and stays steady at full stretch. You must cover all three of those points within thirty seconds. You take the floor just as their point lands.",
+   "solid_top": "You are Nel. What you brought is the desk with the solid oak top, the cable tray along the back, and ten years of guarantee. You must cover all three of those points within thirty seconds. You take the floor just as their point lands."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two hiking boots stand laced on a fitting bench.",
+  "roles": {
+   "featherlight": "You are Tove. Your boot weighs under four hundred grams, dries in an hour, and grips wet rock. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours.",
+   "ankle_guard": "You are Aksel. Three facts about your boot: it cradles the ankle, it resoles for life, and it keeps toes warm at minus ten. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two blenders sit plugged in on a kitchen-stage bench.",
+  "roles": {
+   "ice_crusher": "You are Zora. Your blender crushes ice in ten seconds, holds a litre and a half, and sharpens its own blades. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap.",
+   "silent_run": "You are Milan, selling the blender that runs quieter than a kettle, cleans with one button, and carries seven years on the motor. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two e-readers lie lit on a felt display table.",
+  "roles": {
+   "month_battery": "You are Leyla. Your reader runs six weeks on a charge, reads in full sun, and weighs no more than a postcard. You must cover all three of those points within thirty seconds. You come in short and often.",
+   "warm_light": "You are Sten. Your reader warms its light for night reading, survives the bath, and takes notes with a pen. You must cover all three of those points within thirty seconds. You come in short and often."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two tents stand pitched on a strip of show lawn.",
+  "roles": {
+   "two_minute": "You are Anouk. Your tent pitches in two minutes, packs to the size of a loaf, and stands in a gale. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap.",
+   "stand_tall": "You are Dmitri. In your tent a buyer can stand inside, walk out of two doors onto two porches, and stay cool in summer sun. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two office chairs swivel gently in a corner of the floor.",
+  "roles": {
+   "spine_line": "You are Wen. Your chair holds the lower back, breathes through mesh, and adjusts eleven ways. You must cover all three of those points within thirty seconds. You take the floor just as their point lands.",
+   "firm_seat": "You are Mateus. The chair you stand behind keeps its seat firm for ten years, drops its arms for the desk, and rolls silent on wood. You must cover all three of those points within thirty seconds. You take the floor just as their point lands."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two robot vacuums circle a taped square of floor.",
+  "roles": {
+   "self_empty": "You are Elif. Your robot empties itself for a month, maps every room, and lifts over doorsills. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours.",
+   "corner_reach": "You are Marco. Yours is the robot that sweeps corners with a side brush, washes as it goes, and runs three hours. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two coolers stand open on the tailgate of a display truck.",
+  "roles": {
+   "week_ice": "You are Signe. Your cooler keeps ice for a week, latches bear-tight, and seats two grown adults. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap.",
+   "feather_cool": "You are Anders. Your cooler weighs half as much full, hangs from a shoulder strap, and drains from a tap. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two keyboards sit wired to one demo screen.",
+  "roles": {
+   "quiet_keys": "You are Ferd. Your keyboard types under a whisper, hops three devices by a dial, and lasts half a year a charge. You must cover all three of those points within thirty seconds. You come in short and often.",
+   "spring_back": "You are Irena. Your keyboard springs like a typewriter, swaps every keycap, and sits in an aluminium frame. You must cover all three of those points within thirty seconds. You come in short and often."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two pairs of binoculars rest on a railing over the demo field.",
+  "roles": {
+   "bright_dusk": "You are Petra. Your pair stays bright at dusk, focuses down to a metre, and fits a coat pocket. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap.",
+   "steady_view": "You are Iver. What your pair offers is this: it steadies the shake of your hands, seals against fog and rain, and carries lifetime glass. You must cover all three of those points within thirty seconds. You cut in rather than wait for a gap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two air fryers hum on a counter of tasting plates.",
+  "roles": {
+   "family_basket": "You are Sana. Your fryer takes a whole chicken, cooks two drawers apart, and wipes clean in one pass. You must cover all three of those points within thirty seconds. You take the floor just as their point lands.",
+   "crisp_fast": "You are Loris. Yours is the fryer that crisps in eight minutes, uses a spoonful of oil, and shows the food through a lit window. You must cover all three of those points within thirty seconds. You take the floor just as their point lands."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two suitcases stand handles-up on a rolling ramp.",
+  "roles": {
+   "kerb_glide": "You are Greta. Your case glides on eight wheels, shrugs off a drop, and opens flat on any bed. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours.",
+   "grow_bag": "You are Janko. Three things sell your case: it expands by a third, pockets a laptop at the front, and locks at the zip. You must cover all three of those points within thirty seconds. You answer each of their strengths at once with one of yours."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two garden hoses coil beside one tap on a display wall.",
+  "roles": {
+   "flat_reel": "You are Hedda. Your hose reels itself flat, packs fifty metres into a shoebox, and stays kink-free. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap.",
+   "moss_jet": "You are Piotr. Your hose strips moss with its jet, shapes seven sprays, and ends in brass that outlasts the garden. You must cover all three of those points within thirty seconds. You carry your points straight through any overlap."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two torches lie lit against the wall of a darkened booth.",
+  "roles": {
+   "far_beam": "You are Youssef. Your torch throws a beam a kilometre, runs three nights a charge, and stands tail-down as a lantern. You must cover all three of those points within thirty seconds. You come in short and often.",
+   "pocket_sun": "You are Karin. Your torch burns bright as a headlight, hides in a palm, and shrugs off a puddle. You must cover all three of those points within thirty seconds. You come in short and often."
+  },
+  "private": {},
+  "scoring": {
+   "type": "none"
+  }
+ }
+]

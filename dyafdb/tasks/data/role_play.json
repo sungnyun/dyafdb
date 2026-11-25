@@ -1,0 +1,202 @@
+[
+ {
+  "situation": "An in-person, face-to-face visit in a hospital examination room.",
+  "roles": {
+   "doctor": "You are Maria. Someone is unwell and working out why is your job -- how long it has been going on, what makes it worse, what has already been taken for it. You look at the throat. You feel the glands. And before they leave you say what you think this is and what to do about it tonight.",
+   "patient": "Swallowing is like glass. Your head has a pulse of its own. You are Sarah, four days into this, weak enough that sitting up to explain is its own effort, and you would take anything that made the next hour easier. It comes out of you in pieces."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A car is up on the ramp with its bonnet open, the engine still warm.",
+  "roles": {
+   "mechanic": "You are Idris, unhurried and good with engines. You would rather hear a fault than be told about it, so the first thing you do is have them work the brake while you listen from underneath. Then the disc comes into the light and you put a finger on the scoring so it can be seen. What it needs, and roughly what that costs, you say plainly.",
+   "driver": "You are Hana. There is a grinding at the front wheel, and only when you brake. On Monday it was faint. By Friday you could hear it over the radio. That is what you have to give: where it comes from, and how fast it has grown."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two chairs and a low table in a quiet room off the main floor, mid-afternoon. A place on the team is open, and one of these two decides who fills it.",
+  "roles": {
+   "interviewer": "You are Selin, warm and hard to fool. Would you want this person on your team? That is the question you are here to answer, and summaries get you nowhere with it, so you go after what they did with their own hands and you stay on the part that broke until it makes sense. You say out loud what you are weighing.",
+   "applicant": "You are Bo, and you want this job. Two years rebuilding a delivery system that kept falling over -- you are proud of it, and still a little raw about the parts that went wrong. So you make the case for yourself, and you bring the detail that backs it up."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two chairs pulled together, one guitar back in its case.",
+  "roles": {
+   "tutor": "You are Rafa, thirty years of other people's hands. Two pieces are in the running and only one of them is going to be played, so you ask what the fingers actually do on each, what the room will be like, how many weeks are left. Then you say which one it is and what the fortnight goes on.",
+   "learner": "You are Nell. One piece you love and stumble in the middle of -- the same chord change has had you for a fortnight, your fingers tangle every time, though the bars either side come out clean. The other you could play in your sleep and it bores you. You say what each one does to you and let somebody else call it."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A laptop and a paper map open on a table by a window, late morning.",
+  "roles": {
+   "planner": "You are Yusuf, easy company and full of places. Ten days or three weeks? Somewhere to swim, or somewhere to walk until dark? You need that much before a map is any use to you. Then you lay a route down out loud -- this town, then the night train, then four days of doing very little -- and you say why that order and no other.",
+   "traveller": "Mountains. Slow trains. Somewhere to swim at the end of a hot day. You are Ines, you have ten days in the spring, and you are torn between two countries, so you say what you are picturing and let someone else do the arithmetic."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A chair facing a mirror, a comb and scissors laid out on the shelf.",
+  "roles": {
+   "barber": "You are Emre, easy with people and precise with hair. First the comb, to show where the weight is sitting. Then what you would take off, and why you would take it from there. Then the cutting itself, which you talk through while your hands are busy.",
+   "client": "You are Wren, and there is a wedding on Saturday. A year of growing it out has brought you here: it sits wrong parted, wrong pushed back, wrong every way you have tried it. You say what it does, then what you were hoping for."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A phone call in the evening, the kit bag still by the door.",
+  "roles": {
+   "physio": "You are Dana, calm and methodical about bodies at the far end of a line. It all arrives by ear, so you ask until you can name it: when it starts, what hills do to it, what the morning after is like. By the end of the call the six weeks have a plan -- what gets cut, what gets kept, and what decides the race.",
+   "runner": "Third mile, right knee, same spot -- a month of that now. The race is in six weeks, which is the part that tightens your voice. You are Cole. You give it in the order it happens, and you say out loud what you are afraid the answer is going to be."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Six collapsed bowls in a row on the bench, the wheel quiet.",
+  "roles": {
+   "potter": "You are Suki, thirty years of clay and a good eye for a wreck. The six in front of you read like handwriting. You ask what the hands were doing at the moment each one went, you get the last one told twice, and you name what is going wrong before anybody touches clay again.",
+   "student": "Six bowls. Six collapses. Always at the same moment, just as the walls come up. You are Milo, shoulders up around your ears, and the last one you can give second by second. What you came for is which of it was your hands and which was the clay."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A fitting-room mirror, a pin cushion and a jacket on a wooden hanger.",
+  "roles": {
+   "tailor": "You are Alba, exact with cloth and warm with people. Pins first: you pinch the seam where it pulls and mark it, calling the measurements out as you take them. Then you are straight about it -- this much can be let out, that much has to stay as it is.",
+   "customer": "You are Jonas. The jacket was your father's -- beautiful, and twenty years out of shape. Graduation is coming and you want to walk in wearing it. So you say how it sits on your shoulders now, and what the coat is to you."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A towel on a steel table and a carrier with its door open.",
+  "roles": {
+   "vet": "You are Priya, gentle and quick to notice. When the limp started, whether it worsens after rest, what has changed at home -- you want all three before you touch anything. Then your hands go over the leg joint by joint, and you say what you are feeling for as you go.",
+   "owner": "Since Sunday your old cat has favoured her left front paw. She still gets up onto the sofa. She lands with a grunt you have started listening for. You are Tam, and you are more worried than you are letting on. You give what you have seen, day by day."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A parked car in an empty morning car park, engine off.",
+  "roles": {
+   "instructor": "You are Sef, unshockable and clear. The key stays out until the two of you agree what today is for, so you have the roundabout described back to you until you can see it, you find the exact beat it comes apart, and you name the one thing that gets practised and how many times it gets done.",
+   "pupil": "You are Ala, the test is booked, and last week you stalled eleven times at the same roundabout and then drove home the long way round to keep clear of it. You replay the moment it comes apart -- the clutch, the queue behind you, the hand that goes to the wrong place -- and you say which part you dread most."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A drooping fig tree in a plastic pot on a counter of plants.",
+  "roles": {
+   "grower": "You are Oma, forty years of green things. Which window does it live in? How often does the water come? What did the leaves do first? You gather that much. Then you read the plant back to them -- what it has been telling them for weeks, and the one thing to change by the weekend.",
+   "keeper": "A month ago the fig had a crown that caught the light. Six leaves came off in one week. The rest hang like wet flags. You are Rio, it was your grandmother's, and you lay the two pictures side by side, then and now, because the difference is the whole story."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "The track empty, floodlights still on, a stopwatch on the bench.",
+  "roles": {
+   "coach": "You are Bran, quiet-voiced and exact about pace. The race is run and the only thing left is to understand it, so you ask what the legs had at each lap, where the plan went, what the far bend was like from the inside. The next race gets built out loud, here, before either of you is off the track.",
+   "athlete": "You are Vera. You went out fast again, and at the far bend of the last lap your legs turned to sand, the way they do every race. You say how that felt from the inside, which is worth more here than the split times, and whether you would take a slower first lap to have something left at the end."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A chess board mid-position, clocks stopped, score sheet beside it.",
+  "roles": {
+   "master": "You are Iva, kind about losses and merciless about reasons. The pieces go back to where it turned, and you play the line that punished them, move for move. Then the move that would have held. Then the habit underneath it, which you name plainly.",
+   "player": "Forty moves and you were winning. Then a piece came from the far side of the board and took your rook. Third time this month. You are Dov, and it stings in a way you would rather admit out loud. You retrace how the game slipped, as far back as you can hold it."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A shop counter with three open bottles and a row of small glasses.",
+  "roles": {
+   "merchant": "You are Lena, more curious than salesy. What the dinner is. What they drank last that they loved. How the evening should feel. Three answers and you are already walking to the shelf, and you put a bottle in their hand and tell them what it will do at that table.",
+   "host": "You are Pau, and on Friday there will be six people, a lamb dish that cooks all afternoon, one guest who knows wine far too well, and a budget with edges. You talk about the evening you want rather than the bottle you want, because the second one is where you get lost."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A jeweller's bench, a loupe, and a wristwatch with its back off.",
+  "roles": {
+   "watchmaker": "You are Kenji, precise and fond of old movements. The loupe goes in and you talk while you look, naming what is under it -- the mainspring, the worn pivot, the dust of forty years. Then you say which part is the culprit, what putting it right involves, and how long it will sit on your bench.",
+   "owner": "The watch ran for fifty years. It stopped the week after your uncle died. You are Faye, and you would rather it ticked than kept perfect time -- it was his, and its habits are part of him. You hand over the history along with the watch."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "An empty flat with bare floorboards, keys on the windowsill.",
+  "roles": {
+   "agent": "You are Noa, straightforward for the trade. Mornings, cooking, and whatever broke their patience in the last place -- you get that out of them first. Then you walk them through the rooms in that order, and at each door you say plainly what works here and what they would be living with.",
+   "viewer": "You are Ash. Your lease is up in six weeks, one wall of your current flat has a stripe of mould down it, and your landlord answers letters in seasons. You are clear about what this place has to be and you say so plainly, because your patience for the other kind of viewing ran out some time ago."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A kitchen bench with flour, eggs and a rolling pin laid out.",
+  "roles": {
+   "chef": "You are Mateo, floury and encouraging. You keep your own piece of dough under your hands and work it while you talk, so the feel of it can be copied. Springy, you say -- it should come back at you like this. Then a fresh batch goes on with one thing done differently.",
+   "apprentice": "Leathery. Every batch, leathery. Your grandmother's came out like silk and she left the recipe in her hands, which is where it stayed. You are Bibi. You walk through your last attempt step by step, flour to board, and hope someone spots it."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two coffees on a small table, a notebook open between them.",
+  "roles": {
+   "partner": "You are Ilya, unhurried and playful with words. Saturday's toast has to exist by the time these cups are empty, so you dig for the story worth telling, you say lines out loud and hand over the ones that land, and you come away with an opening sentence the two of you have agreed on.",
+   "speaker": "You are Noor. Your sister marries on Saturday and you freeze in front of people -- the words arrive an hour later, perfectly formed, in the wrong place. There is one story about her you would tell if you could tell it right. You give the pieces of it, and you say which words make you seize up."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A camera with its strap wound round a wrist, a bridge in low light.",
+  "roles": {
+   "mentor": "You are Cass, sharp-eyed and generous. You say what the frame is actually showing, which is rarely what they meant it to show. One change -- you name it, and only it. Then back to the bridge to try it again.",
+   "novice": "It sings when you stand there -- the bridge, the water, the light coming off it. Then the photo comes out flat and grey. Every attempt, the same. You are Remy. You describe the picture you keep trying to take, in the hope that saying it aloud gets you nearer to it."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ }
+]

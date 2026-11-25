@@ -1,0 +1,1026 @@
+[
+ {
+  "situation": "Saturday's rehearsal needs a room, and five are on the sheet: Aspen, Maple, Willow, Cedar and Juniper.",
+  "roles": {
+   "repairs": "You are Priya. The last booking went badly. This time the room gets sorted before anyone carries an amplifier up a staircase.",
+   "bookings": "You are Tomas, the one who always ends up chasing the booking sheet. You would like it settled today."
+  },
+  "private": {
+   "repairs": "On Tuesday you walked past two of them. Maple's ceiling has been leaking since the storm, and Cedar is stripped back for repainting all week.",
+   "bookings": "The board this morning had Aspen held all Saturday for a recording, and the choir has taken Juniper for their rehearsal."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "repairs": [
+     [
+      "ceiling",
+      "leaking",
+      "dripping",
+      "leak",
+      "leaks",
+      "leaky"
+     ],
+     [
+      "repainting",
+      "painters",
+      "stripped back",
+      "stripped",
+      "paint"
+     ]
+    ],
+    "bookings": [
+     [
+      "recording",
+      "recorded"
+     ],
+     [
+      "choir",
+      "chorus",
+      "singers"
+     ]
+    ]
+   },
+   "candidates": [
+    "aspen",
+    "maple",
+    "willow",
+    "cedar",
+    "juniper"
+   ],
+   "solution": [
+    "willow"
+   ]
+  }
+ },
+ {
+  "situation": "One campsite by the lake has to be picked from five -- Badger, Otter, Marten, Falcon and Heron.",
+  "roles": {
+   "ground": "You are Mira. The tent rides on your back this trip, and you have strong feelings about sleeping on a slope.",
+   "warden": "You are Otto. Last summer you drove up to a full site. This year you rang ahead and asked."
+  },
+  "private": {
+   "ground": "Yesterday you walked the whole shore. Otter sits in a dip that floods whenever it rains, and Heron is roped off around a wasp nest.",
+   "warden": "Two things came back on the phone. Badger is taken by a school group all week, and Marten has lost its water supply."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "ground": [
+     [
+      "floods",
+      "flooding",
+      "waterlogged"
+     ],
+     [
+      "wasps",
+      "wasp nest",
+      "stinging"
+     ]
+    ],
+    "warden": [
+     [
+      "school group",
+      "school party",
+      "schoolchildren",
+      "school"
+     ],
+     [
+      "water supply",
+      "standpipe",
+      "water tap",
+      "out of water"
+     ]
+    ]
+   },
+   "candidates": [
+    "badger",
+    "otter",
+    "marten",
+    "falcon",
+    "heron"
+   ],
+   "solution": [
+    "falcon"
+   ]
+  }
+ },
+ {
+  "situation": "Five flats could be viewed this weekend: Elmswood, Colthouse, Larkhill, Denmead and Brambury. It is time to pick one.",
+  "roles": {
+   "listings": "You are Hana. A month of watching the listings every morning is a month you would like back.",
+   "surveys": "You are Sam, the one who reads the survey properly. The last place you took had a surprise behind the plaster."
+  },
+  "private": {
+   "listings": "Two are already gone. Larkhill sold last week, and Brambury has a tenant staying until autumn.",
+   "surveys": "The reports on two of them made your mind up: damp through the back wall at Colthouse, and Denmead directly under the flight path."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "listings": [
+     [
+      "sold",
+      "under offer"
+     ],
+     [
+      "tenant",
+      "occupied",
+      "until autumn"
+     ]
+    ],
+    "surveys": [
+     [
+      "damp",
+      "mould",
+      "moisture"
+     ],
+     [
+      "flight path",
+      "aircraft",
+      "planes overhead",
+      "noise complaint"
+     ]
+    ]
+   },
+   "candidates": [
+    "elmswood",
+    "colthouse",
+    "larkhill",
+    "denmead",
+    "brambury"
+   ],
+   "solution": [
+    "elmswood"
+   ]
+  }
+ },
+ {
+  "situation": "Sunday's walk will follow one of five routes: Stonebeck, Kingsmoor, Ridgeway, Highfold and Longmere.",
+  "roles": {
+   "closures": "You are Nils. You like to know what you are walking into. The notices get checked before anything is agreed.",
+   "timing": "You are Bea, the one holding the map, and finishing in daylight matters more to you than the view."
+  },
+  "private": {
+   "closures": "The notice board had two of them on it. Ridgeway is shut after a rockfall, and Longmere is under water at the crossing.",
+   "timing": "You measured two routes last night. Stonebeck has its car park dug up, and Highfold runs four hours longer than the daylight you have."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "closures": [
+     [
+      "rockfall",
+      "landslip",
+      "rocks came down"
+     ],
+     [
+      "under water",
+      "flooded",
+      "the crossing"
+     ]
+    ],
+    "timing": [
+     [
+      "car park",
+      "parking",
+      "dug up",
+      "roadworks"
+     ],
+     [
+      "four hours",
+      "daylight",
+      "longer than",
+      "too long"
+     ]
+    ]
+   },
+   "candidates": [
+    "stonebeck",
+    "kingsmoor",
+    "ridgeway",
+    "highfold",
+    "longmere"
+   ],
+   "solution": [
+    "kingsmoor"
+   ]
+  }
+ },
+ {
+  "situation": "The move comes down to five buildings. Quarry, Northgate, Pinfold, Oakhill and Redmayne are the shortlist.",
+  "roles": {
+   "services": "You are Yusuf, the one who will be there every day making the place work. So you went and stood in each of them.",
+   "costs": "You are Ines. You keep the numbers, and you have watched a move like this go over budget once already."
+  },
+  "private": {
+   "services": "Two visits stuck with you: Northgate has the lift out of action until spring, and Oakhill has lost its fibre connection.",
+   "costs": "Two answers came over the phone. Pinfold costs double the budget, and Quarry has parking for only two cars."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "services": [
+     [
+      "the lift",
+      "elevator",
+      "out of action",
+      "lift is out"
+     ],
+     [
+      "fibre",
+      "broadband",
+      "connection",
+      "internet"
+     ]
+    ],
+    "costs": [
+     [
+      "double the budget",
+      "twice the",
+      "over budget",
+      "double budget"
+     ],
+     [
+      "two cars",
+      "parking",
+      "spaces"
+     ]
+    ]
+   },
+   "candidates": [
+    "quarry",
+    "northgate",
+    "pinfold",
+    "oakhill",
+    "redmayne"
+   ],
+   "solution": [
+    "redmayne"
+   ]
+  }
+ },
+ {
+  "situation": "A birthday dinner wants a table at one of five restaurants: Figtree, Salthouse, Bellota, Lantern and Copperpot.",
+  "roles": {
+   "menus": "You are Priya. You collect menus the way other people collect tickets, and two places got a call from you this morning.",
+   "corners": "You are Emil. All five sit on your walk home, and you notice things."
+  },
+  "private": {
+   "menus": "The calls settled it: Lantern is closed on Mondays, and Copperpot seats parties of four at most.",
+   "corners": "This week you noticed two: the kitchen at Salthouse flooded out, and Figtree is fully booked for the month."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "menus": [
+     [
+      "closed on monday",
+      "shut on monday",
+      "closed monday"
+     ],
+     [
+      "seats four",
+      "parties of four",
+      "table for four",
+      "small tables"
+     ]
+    ],
+    "corners": [
+     [
+      "kitchen flooded",
+      "flooded",
+      "water damage",
+      "burst pipe"
+     ],
+     [
+      "fully booked",
+      "booked out",
+      "booked up",
+      "booked for the month"
+     ]
+    ]
+   },
+   "candidates": [
+    "figtree",
+    "salthouse",
+    "bellota",
+    "lantern",
+    "copperpot"
+   ],
+   "solution": [
+    "bellota"
+   ]
+  }
+ },
+ {
+  "situation": "Saturday's move needs a hire van, and the row holds five: Yeoman, Drover, Atlas, Skylark and Packhorse.",
+  "roles": {
+   "yard": "You are Callum, and on your lunch break you stopped by the hire row to look the vans over.",
+   "measures": "You are Dora. The big furniture got the tape treatment last night, because you have been caught out before."
+  },
+  "private": {
+   "yard": "Two of them you can rule out from the visit alone. Atlas is out with another hirer until Sunday, and Drover failed its inspection this week.",
+   "measures": "The tape settled two things: Yeoman is too short inside for the wardrobe, and Packhorse burns oil badly."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "yard": [
+     [
+      "another hirer",
+      "out until sunday",
+      "already hired",
+      "out on hire"
+     ],
+     [
+      "failed its inspection",
+      "inspection",
+      "off the road"
+     ]
+    ],
+    "measures": [
+     [
+      "too short",
+      "wardrobe",
+      "under two metres"
+     ],
+     [
+      "burns oil",
+      "smokes",
+      "oil light",
+      "drinks oil"
+     ]
+    ]
+   },
+   "candidates": [
+    "yeoman",
+    "drover",
+    "atlas",
+    "skylark",
+    "packhorse"
+   ],
+   "solution": [
+    "skylark"
+   ]
+  }
+ },
+ {
+  "situation": "Sunday wants a picnic. The spots in the running are Willowmead, Thornlea, Millpond, Foxholt and Reedmarsh.",
+  "roles": {
+   "grounds": "You are Sena. This morning's loop with the dog went past all five.",
+   "notices": "You are Bram. The parish board gets read while you wait for bread. This week it repaid you."
+  },
+  "private": {
+   "grounds": "Two spots showed their hand on the run. Millpond is being mowed on Sunday morning, and Foxholt has an ants' nest across the flat ground.",
+   "notices": "Two lines on the board mattered: Reedmarsh goes under water at high tide, and the summer fair has Thornlea for Sunday."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "grounds": [
+     [
+      "being mowed",
+      "mowers",
+      "cut on sunday",
+      "mowing"
+     ],
+     [
+      "ants",
+      "ants' nest",
+      "crawling"
+     ]
+    ],
+    "notices": [
+     [
+      "high tide",
+      "under water",
+      "tide covers"
+     ],
+     [
+      "summer fair",
+      "the fair",
+      "fairground",
+      "fete"
+     ]
+    ]
+   },
+   "candidates": [
+    "willowmead",
+    "thornlea",
+    "millpond",
+    "foxholt",
+    "reedmarsh"
+   ],
+   "solution": [
+    "willowmead"
+   ]
+  }
+ },
+ {
+  "situation": "Film night on Friday needs one film from a shortlist of five: Quietus, Applewood, Moonrail, Skelter and Harbourlight.",
+  "roles": {
+   "runtime": "You are Noor, the one who checks the practical side before everyone arrives.",
+   "audience": "You are Felix. You know who is coming on Friday, and you know what they have already seen."
+  },
+  "private": {
+   "runtime": "Two checks came back bad. Moonrail runs three and a half hours, and the only streamable copy of Harbourlight is dubbed.",
+   "audience": "Two guest facts matter. Half the group watched Skelter last month, and Quietus is rated eighteen with Sam's little brother coming."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "runtime": [
+     [
+      "three and a half hours",
+      "runs past midnight",
+      "three hours"
+     ],
+     [
+      "dubbed",
+      "dubbing",
+      "wrong language"
+     ]
+    ],
+    "audience": [
+     [
+      "watched",
+      "already seen",
+      "saw it last month",
+      "seen it"
+     ],
+     [
+      "rated eighteen",
+      "age rating",
+      "eighteen certificate"
+     ]
+    ]
+   },
+   "candidates": [
+    "quietus",
+    "applewood",
+    "moonrail",
+    "skelter",
+    "harbourlight"
+   ],
+   "solution": [
+    "applewood"
+   ]
+  }
+ },
+ {
+  "situation": "One of five cafes gets this afternoon's work: Ottoline, Beanrow, Grindstone, Cloister and Marigold.",
+  "roles": {
+   "yesterday": "You are Hana. Two of these had you at a table only a day ago. It is fresh in your mind.",
+   "regular": "You are Theo. Coffee in this town is a daily habit of yours, and you hear things."
+  },
+  "private": {
+   "yesterday": "Two findings are fresh: the wifi at Grindstone is down again, and Ottoline closes at two on weekdays.",
+   "regular": "Two things reached you this week. Beanrow has a band practising upstairs all afternoon, and the language class has every socket at Cloister."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "yesterday": [
+     [
+      "wifi",
+      "internet is out",
+      "connection is down"
+     ],
+     [
+      "closes at two",
+      "shuts at two",
+      "early closing"
+     ]
+    ],
+    "regular": [
+     [
+      "band practising",
+      "band upstairs",
+      "drums",
+      "rehearsing"
+     ],
+     [
+      "socket",
+      "sockets",
+      "power points",
+      "language class"
+     ]
+    ]
+   },
+   "candidates": [
+    "ottoline",
+    "beanrow",
+    "grindstone",
+    "cloister",
+    "marigold"
+   ],
+   "solution": [
+    "marigold"
+   ]
+  }
+ },
+ {
+  "situation": "Five rowing boats sit on the rack: Moorhen, Grebe, Pintail, Teal and Mallard. One of them goes out.",
+  "roles": {
+   "boathouse": "You are Otto. You helped drag the boats out this morning and saw the state of them.",
+   "ledger": "You are Mira, keeper of the hire ledger, and you know what is written in it."
+  },
+  "private": {
+   "boathouse": "The morning showed you two things. Grebe has a crack along the hull and takes water, and Teal is reserved for the lesson group till four.",
+   "ledger": "Two entries stand out: Moorhen's oars went off for repair on Tuesday, and Pintail is promised to the birthday party at three."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "boathouse": [
+     [
+      "crack",
+      "cracked hull",
+      "takes water",
+      "taking water"
+     ],
+     [
+      "reserved",
+      "lesson group",
+      "lessons till four"
+     ]
+    ],
+    "ledger": [
+     [
+      "oars",
+      "off for repair",
+      "no oars"
+     ],
+     [
+      "birthday party",
+      "promised",
+      "party at three"
+     ]
+    ]
+   },
+   "candidates": [
+    "moorhen",
+    "grebe",
+    "pintail",
+    "teal",
+    "mallard"
+   ],
+   "solution": [
+    "mallard"
+   ]
+  }
+ },
+ {
+  "situation": "The wedding still needs a band, and five names are on the list: Palomino, Junction, Silvertide, Brasswork and Reverie.",
+  "roles": {
+   "quotes": "You are Ines. The quotes came to you, and you read the small print twice.",
+   "dates": "You are Ravi. You rang around about the date, because the date moves for nobody."
+  },
+  "private": {
+   "quotes": "The small print buried two of them. Brasswork charges twice the fee of everyone else, and Silvertide split up in the spring.",
+   "dates": "Two calls were enough: Junction is already booked for that Saturday, and Reverie plays heavy metal, loud and only that."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "quotes": [
+     [
+      "twice the fee",
+      "double the fee",
+      "twice what"
+     ],
+     [
+      "split up",
+      "broke up",
+      "disbanded"
+     ]
+    ],
+    "dates": [
+     [
+      "already booked",
+      "booked that saturday",
+      "taken that date"
+     ],
+     [
+      "heavy metal",
+      "metal band",
+      "thrash"
+     ]
+    ]
+   },
+   "candidates": [
+    "palomino",
+    "junction",
+    "silvertide",
+    "brasswork",
+    "reverie"
+   ],
+   "solution": [
+    "palomino"
+   ]
+  }
+ },
+ {
+  "situation": "The bake sale committee has five halls to choose between: Kilnside, Cedarholm, Ashcombe, Brightwater and Fallowfield.",
+  "roles": {
+   "keys": "You are Wren, holder of the key list for the halls, and two calls found you this morning.",
+   "visits": "You are Piet. On Tuesday you walked through two of the halls, stall plan in hand."
+  },
+  "private": {
+   "keys": "The calls carried two facts. Cedarholm is double booked with the chess club, and Brightwater has its floor up for sanding all week.",
+   "visits": "The walk-through told you plenty. The boiler at Kilnside is out and the place is freezing, and Fallowfield is too small for the six stalls."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "keys": [
+     [
+      "double booked",
+      "chess club",
+      "already promised"
+     ],
+     [
+      "floor is up",
+      "sanding",
+      "sanded",
+      "floorboards"
+     ]
+    ],
+    "visits": [
+     [
+      "boiler",
+      "freezing",
+      "cold as"
+     ],
+     [
+      "too small",
+      "six stalls",
+      "half the stalls"
+     ]
+    ]
+   },
+   "candidates": [
+    "kilnside",
+    "cedarholm",
+    "ashcombe",
+    "brightwater",
+    "fallowfield"
+   ],
+   "solution": [
+    "ashcombe"
+   ]
+  }
+ },
+ {
+  "situation": "Winter storage has to be sorted. The units on offer are Duncastle, Elmlock, Boxton, Crateway and Alcove.",
+  "roles": {
+   "viewing": "You are Sol. On Monday you went round two units with a torch and a tape measure.",
+   "contract": "You are Zara, the one who reads the contracts, because somebody has to."
+  },
+  "private": {
+   "viewing": "Monday left you sure about two. Alcove has a leak coming through the roof. Boxton sits up three flights with the goods lift away for service.",
+   "contract": "Two clauses jumped out: Crateway wants a full year paid up front, and Duncastle locks its doors from six at night until eight in the morning."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "viewing": [
+     [
+      "leak",
+      "leaking roof",
+      "water coming through"
+     ],
+     [
+      "three flights",
+      "stairs",
+      "goods lift"
+     ]
+    ],
+    "contract": [
+     [
+      "year up front",
+      "paid up front",
+      "twelve months up front"
+     ],
+     [
+      "locks at six",
+      "locked overnight",
+      "six at night"
+     ]
+    ]
+   },
+   "candidates": [
+    "duncastle",
+    "elmlock",
+    "boxton",
+    "crateway",
+    "alcove"
+   ],
+   "solution": [
+    "elmlock"
+   ]
+  }
+ },
+ {
+  "situation": "The children's swimming lessons will happen at one of five pools -- Cascade, Riverbank, Dolphin, Splashway and Neptune.",
+  "roles": {
+   "timetable": "You are Ada. The family diary lives in your head, and last night you cross-checked it.",
+   "trials": "You are Marek. Over half term you took the kids to try two of the pools."
+  },
+  "private": {
+   "timetable": "The cross-check ruled out two options. Dolphin's beginner slot clashes with football, and Cascade runs a gala every Saturday this term.",
+   "trials": "Half term taught you two things: the water at Riverbank is unheated and the kids came out blue, and Neptune keeps its shallow end roped off for the club."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "timetable": [
+     [
+      "clashes with football",
+      "football",
+      "same time as"
+     ],
+     [
+      "gala",
+      "galas",
+      "competition every saturday"
+     ]
+    ],
+    "trials": [
+     [
+      "unheated",
+      "freezing water",
+      "came out blue",
+      "cold water"
+     ],
+     [
+      "roped off",
+      "shallow end",
+      "club only"
+     ]
+    ]
+   },
+   "candidates": [
+    "cascade",
+    "riverbank",
+    "dolphin",
+    "splashway",
+    "neptune"
+   ],
+   "solution": [
+    "splashway"
+   ]
+  }
+ },
+ {
+  "situation": "Festival posters need a print shop, and five are in reach: Rollers, Inkwell, Typeface, Pressgang and Cartridge.",
+  "roles": {
+   "samples": "You are Bea, and last week you picked up samples from two of the shops.",
+   "sizes": "You are Yusuf. The posters are enormous, so ringing round about the big formats fell to you."
+  },
+  "private": {
+   "samples": "The samples told their own story. Inkwell's reds come out brown, and Pressgang is shut for the month while the owner is away, phone and all.",
+   "sizes": "Two calls closed two doors: Rollers stops at A2 so the big sheets are beyond it, and Typeface has its large machine jammed with a part on order."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "samples": [
+     [
+      "reds come out brown",
+      "colours are off",
+      "muddy"
+     ],
+     [
+      "shut for the month",
+      "owner is away",
+      "closed for august"
+     ]
+    ],
+    "sizes": [
+     [
+      "stops at a2",
+      "a2 at most",
+      "too big for"
+     ],
+     [
+      "jammed",
+      "part on order",
+      "machine is down"
+     ]
+    ]
+   },
+   "candidates": [
+    "rollers",
+    "inkwell",
+    "typeface",
+    "pressgang",
+    "cartridge"
+   ],
+   "solution": [
+    "cartridge"
+   ]
+  }
+ },
+ {
+  "situation": "August needs kennels for the dog, and five are within driving distance: Tailwind, Rushmoor, Barkfield, Hollowtree and Greenpaws.",
+  "roles": {
+   "tour": "You are Nell. On Saturday you toured two kennels and trusted your nose.",
+   "forms": "You are Idris, and paperwork finds you, so the forms round was yours."
+  },
+  "private": {
+   "tour": "The visits decided two of them. Barkfield keeps the dogs on concrete floors and it echoes. Hollowtree is full for August, all of it.",
+   "forms": "The forms carried two catches: Greenpaws wants a vaccination the dog's vet stopped stocking, and Rushmoor is closed for pickup on weekends."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "tour": [
+     [
+      "concrete",
+      "echoes",
+      "bare runs"
+     ],
+     [
+      "full for august",
+      "full up",
+      "waiting list"
+     ]
+    ],
+    "forms": [
+     [
+      "vaccination",
+      "jab",
+      "vaccine"
+     ],
+     [
+      "closed for pickup",
+      "weekend pickup",
+      "collect on weekends"
+     ]
+    ]
+   },
+   "candidates": [
+    "tailwind",
+    "rushmoor",
+    "barkfield",
+    "hollowtree",
+    "greenpaws"
+   ],
+   "solution": [
+    "tailwind"
+   ]
+  }
+ },
+ {
+  "situation": "An evening class for the two of you. The term list offers Emberkiln, Wheelhouse, Brushline, Figura and Loomshed.",
+  "roles": {
+   "schedule": "You are Cleo. Both your shifts went up against the term dates last night.",
+   "reviews": "You are Jonah. You read the reviews to the end, including the grumpy ones."
+  },
+  "private": {
+   "schedule": "Two clashes came out of it. Wheelhouse meets on the night of your late shift, and Figura moved to mornings this term.",
+   "reviews": "The grumpy ones earned their keep: Emberkiln's kiln broke and firing is off until it is replaced, and Loomshed expects you to bring your own loom."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "schedule": [
+     [
+      "late shift",
+      "clashes with the shift",
+      "same night as"
+     ],
+     [
+      "mornings",
+      "moved to morning",
+      "daytime now"
+     ]
+    ],
+    "reviews": [
+     [
+      "kiln broke",
+      "kiln is broken",
+      "firing is off"
+     ],
+     [
+      "bring your own loom",
+      "own loom",
+      "loom costs"
+     ]
+    ]
+   },
+   "candidates": [
+    "emberkiln",
+    "wheelhouse",
+    "brushline",
+    "figura",
+    "loomshed"
+   ],
+   "solution": [
+    "brushline"
+   ]
+  }
+ },
+ {
+  "situation": "Five ferry crossings could carry the trip: Seaholly, Crestline, Bluewater, Windward and Sandpiper.",
+  "roles": {
+   "harbour": "You are Tomas. The port office has a counter, and you stood at it asking.",
+   "sailings": "You are Ruth. Boats have sailed without you before, so the times get read twice."
+  },
+  "private": {
+   "harbour": "The counter gave you two answers. Sandpiper is out of the water for hull work, and Bluewater takes foot passengers only, so the car stays behind.",
+   "sailings": "The times ruled out two. Crestline's last return leaves before the concert ends, and Seaholly sails only on weekdays."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "harbour": [
+     [
+      "hull work",
+      "out of the water",
+      "in dry dock"
+     ],
+     [
+      "foot passengers",
+      "car stays",
+      "walk on only"
+     ]
+    ],
+    "sailings": [
+     [
+      "last return",
+      "leaves before",
+      "back too early"
+     ],
+     [
+      "weekdays",
+      "weekday sailings",
+      "monday to friday"
+     ]
+    ]
+   },
+   "candidates": [
+    "seaholly",
+    "crestline",
+    "bluewater",
+    "windward",
+    "sandpiper"
+   ],
+   "solution": [
+    "windward"
+   ]
+  }
+ },
+ {
+  "situation": "One allotment plot gets taken on. The five going spare are Suncrest, Larkspur, Cornerstone, Mosswood and Bramblegate.",
+  "roles": {
+   "soil": "You are Rosa. You went round with a fork and turned a spade's depth in each plot.",
+   "office": "You are Kai. The site hut answers questions if you ask, so you asked about the practical side."
+  },
+  "private": {
+   "soil": "The fork found two problems. Cornerstone is solid clay a hand down. Bramblegate is riddled with bindweed root.",
+   "office": "Two answers settled it: Suncrest has its water standpipe removed for the season, and Mosswood sits in the shade of the poplars from noon."
+  },
+  "scoring": {
+   "type": "relay",
+   "facts": {
+    "soil": [
+     [
+      "clay",
+      "solid clay",
+      "claggy"
+     ],
+     [
+      "bindweed",
+      "riddled with",
+      "weed root"
+     ]
+    ],
+    "office": [
+     [
+      "standpipe",
+      "water is off",
+      "no tap this season"
+     ],
+     [
+      "shade",
+      "poplars",
+      "shadow from noon"
+     ]
+    ]
+   },
+   "candidates": [
+    "suncrest",
+    "larkspur",
+    "cornerstone",
+    "mosswood",
+    "bramblegate"
+   ],
+   "solution": [
+    "larkspur"
+   ]
+  }
+ }
+]

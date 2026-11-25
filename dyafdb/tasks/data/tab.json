@@ -1,0 +1,302 @@
+[
+ {
+  "situation": "The claim line on the courier form takes exactly one of two lines: the ten pound credit, or the full refund with the delivery fee back. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Rosa, on the phone about the lamp that came off the van cracked through the shade and loose at the base. You must make the full refund with the delivery fee back the line on the form. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Theo, taking the call about the cracked lamp from today's route, with a damage budget that covers the ten pound credit on its own. You must make the ten pound credit the line on the form. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "ten_credit": "the ten pound credit",
+    "refund_fee_back": "the full refund with the delivery fee back"
+   },
+   "seeker": "refund_fee_back"
+  }
+ },
+ {
+  "situation": "The term line on the renewal form takes exactly one of two lines: the year at the new rent, or the year at the old rent. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Asha, calling about the flat you have kept spotless for three years, with the renewal form due back today. You must make the year at the old rent the line on the form. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Piers, on the phone with the renewal form out, where the street's rents moved up over the year and the new figure keeps the flat in step. You must make the year at the new rent the line on the form. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "new_rent": "the year at the new rent",
+    "old_rent": "the year at the old rent"
+   },
+   "seeker": "old_rent"
+  }
+ },
+ {
+  "situation": "The order line on tonight's delivery sheet takes exactly one of two lines: the standard wheel from the van, or the aged wheel at the old price. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Luca, on the phone about tonight's cheese course, built around the aged wheel the menu already names. You must make the aged wheel at the old price the line on the sheet. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Dora, on the van phone with the delivery sheet up, where the standard wheel sits crated behind you and the aged one costs a detour to the depot. You must make the standard wheel from the van the line on the sheet. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "van_wheel": "the standard wheel from the van",
+    "aged_wheel": "the aged wheel at the old price"
+   },
+   "seeker": "aged_wheel"
+  }
+ },
+ {
+  "situation": "The handover line on the design invoice takes exactly one of two lines: the revision at the day rate, or the revision included. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Nia, on the phone about the poster that needs its third colour pass before the printer's slot tomorrow. You must make the revision included the line on the invoice. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Ezra, with the invoice open on the poster job, where two passes were in the quote and every pass past them is a day at the desk. You must make the revision at the day rate the line on the invoice. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "billed_revision": "the revision at the day rate",
+    "included_revision": "the revision included"
+   },
+   "seeker": "included_revision"
+  }
+ },
+ {
+  "situation": "The fee line on the selling agreement takes exactly one of two lines: the flat eighty, or the tenth of the sale price. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Milo, on the phone about selling the dresser for them at the weekend market, where your stall, your van and your morning do the work. You must make the tenth of the sale price the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Greta, with the agreement out for the dresser going to market, where the flat eighty was the figure the whole plan was built on. You must make the flat eighty the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "flat_eighty": "the flat eighty",
+    "tenth_share": "the tenth of the sale price"
+   },
+   "seeker": "tenth_share"
+  }
+ },
+ {
+  "situation": "The claim line on the cleaning ticket takes exactly one of two lines: the free next clean, or the curtains' full value in cash. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Hana, on the phone about the sitting room curtains that came back with a bleach streak down one fold. You must make the curtains' full value in cash the line on the ticket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Viktor, at the counter with the ticket in hand, where a free next clean squares most slips and cash lines come out of the till. You must make the free next clean the line on the ticket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "free_next_clean": "the free next clean",
+    "curtain_value": "the curtains' full value in cash"
+   },
+   "seeker": "curtain_value"
+  }
+ },
+ {
+  "situation": "The make good line on the trade account takes exactly one of two lines: the matched grout tin, or the retile at their cost. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Sofia, ringing about the bathroom tiles that arrived a shade off with half the wall already up. You must make the retile at their cost the line on the account. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Anton, on the trade desk, where a matched grout tin leaves the yard today and a retile line lands on the yard's own account. You must make the matched grout tin the line on the account. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "grout_tin": "the matched grout tin",
+    "retile_cost": "the retile at their cost"
+   },
+   "seeker": "retile_cost"
+  }
+ },
+ {
+  "situation": "The goodwill line on the salon book takes exactly one of two lines: the free fix up trim, or the refund with the next cut free. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Carys, calling about the fringe cut a finger too short three days before the family photos. You must make the refund with the next cut free the line in the book. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Renzo, at the salon desk with the book open, where a fix up chair sits free this afternoon and refund lines come off the day's take. You must make the free fix up trim the line in the book. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "fix_up_trim": "the free fix up trim",
+    "refund_next_free": "the refund with the next cut free"
+   },
+   "seeker": "refund_next_free"
+  }
+ },
+ {
+  "situation": "The rate line on the plot ledger takes exactly one of two lines: the plot at the new rate, or the plot at last year's rate. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Wilf, calling about the allotment plot you have dug for nine seasons, with the ledger closing today. You must make the plot at last year's rate the line in the ledger. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Petra, with the plot ledger open, where the water bill went up over the winter and the new rate is what keeps the taps on. You must make the plot at the new rate the line in the ledger. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "new_rate": "the plot at the new rate",
+    "old_rate": "the plot at last year's rate"
+   },
+   "seeker": "old_rate"
+  }
+ },
+ {
+  "situation": "The term line on the garage agreement takes exactly one of two lines: the year at the raised rent, or the year at the same rent. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Jules, on the phone about the lock up garage that has held your tools for six years, renewal due tonight. You must make the year at the same rent the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Santos, with the agreement out, where the row of garages just got new roofs and the raised figure is what pays that work off. You must make the year at the raised rent the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "raised_rent": "the year at the raised rent",
+    "same_rent": "the year at the same rent"
+   },
+   "seeker": "same_rent"
+  }
+ },
+ {
+  "situation": "The season line on the room diary takes exactly one of two lines: the season at the listed rate, or the season at the old rate. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Kasia, calling about the rehearsal room the band has held every Tuesday for three years, diary closing this week. You must make the season at the old rate the line in the diary. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Bruno, with the room diary open, where the listed rate is what every new booking pays and the old rate predates the new desk. You must make the season at the listed rate the line in the diary. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "listed_rate": "the season at the listed rate",
+    "old_room_rate": "the season at the old rate"
+   },
+   "seeker": "old_room_rate"
+  }
+ },
+ {
+  "situation": "The order line on the paint docket takes exactly one of two lines: the nearest shade off the shelf, or the mixed match at the same price. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Ines, on the phone about the hallway colour the client signed off, with the tins due on site tomorrow. You must make the mixed match at the same price the line on the docket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Gorka, at the paint counter with the docket up, where the shelf shade goes in the van tonight and a mixed match ties up the machine for an hour. You must make the nearest shade off the shelf the line on the docket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "shelf_shade": "the nearest shade off the shelf",
+    "mixed_match": "the mixed match at the same price"
+   },
+   "seeker": "mixed_match"
+  }
+ },
+ {
+  "situation": "The menu line on the morning order takes exactly one of two lines: the brill from this morning's boat, or the turbot from the market run. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Astrid, on the phone about tonight's fish course, printed on the menu as turbot since Monday. You must make the turbot from the market run the line on the order. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Emil, on the quay phone with the order sheet, where the brill came off your own boat at dawn and the market run costs the afternoon. You must make the brill from this morning's boat the line on the order. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "brill_boat": "the brill from this morning's boat",
+    "turbot_market": "the turbot from the market run"
+   },
+   "seeker": "turbot_market"
+  }
+ },
+ {
+  "situation": "The supply line on the yard docket takes exactly one of two lines: the ash boards in stock, or the oak boards from the depot. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Tilda, ringing about the bookshelf job quoted in oak, with the client's deposit already banked. You must make the oak boards from the depot the line on the docket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Roman, on the yard phone with the docket up, where the ash sits stickered by the gate and the oak means a depot truck on Friday. You must make the ash boards in stock the line on the docket. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "ash_stock": "the ash boards in stock",
+    "oak_depot": "the oak boards from the depot"
+   },
+   "seeker": "oak_depot"
+  }
+ },
+ {
+  "situation": "The coverage line on the wedding contract takes exactly one of two lines: the extra hour at the evening rate, or the extra hour included. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Fern, on the phone about the first dance that moved past the booked eight o'clock finish. You must make the extra hour included the line on the contract. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Dario, with the wedding contract open, where the booked hours end at eight and every hour past it is a second shoot squeezed off the diary. You must make the extra hour at the evening rate the line on the contract. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "evening_rate": "the extra hour at the evening rate",
+    "hour_included": "the extra hour included"
+   },
+   "seeker": "hour_included"
+  }
+ },
+ {
+  "situation": "The delivery line on the translation invoice takes exactly one of two lines: the appendix at the page rate, or the appendix folded in. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Odile, on the phone about the appendix the author added after the contract was signed, due with the book. You must make the appendix folded in the line on the invoice. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Janek, with the invoice open on the manuscript, where the quoted chapters are done and the appendix is forty new pages at the desk. You must make the appendix at the page rate the line on the invoice. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "page_rate": "the appendix at the page rate",
+    "appendix_in": "the appendix folded in"
+   },
+   "seeker": "appendix_in"
+  }
+ },
+ {
+  "situation": "The works line on the garden quote takes exactly one of two lines: the side bed as a fresh quote, or the side bed included. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Rhodri, on the phone about the side bed the two of you paced out on the first visit, missing from the drawings. You must make the side bed included the line on the quote. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Alba, with the garden quote open, where the drawings cover the lawn and the terrace and the side bed is two days of digging beyond them. You must make the side bed as a fresh quote the line on the quote. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "fresh_quote": "the side bed as a fresh quote",
+    "side_bed_in": "the side bed included"
+   },
+   "seeker": "side_bed_in"
+  }
+ },
+ {
+  "situation": "The fee line on the weekend consignment takes exactly one of two lines: the flat forty for the weekend, or the third of each sale. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Noa, on the phone about hanging their paintings at your stall this weekend, where your wall, your float and your patter move the work. You must make the third of each sale the line on the consignment. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Ira, with the consignment sheet out for the paintings, where the flat forty was the figure that made the weekend worth risking. You must make the flat forty for the weekend the line on the consignment. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "flat_forty": "the flat forty for the weekend",
+    "third_share": "the third of each sale"
+   },
+   "seeker": "third_share"
+  }
+ },
+ {
+  "situation": "The pay line on the delivery slate takes exactly one of two lines: the flat twenty for the day, or the fiver on every load. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Cai, on the phone about running the firewood rounds all Saturday, where your trailer and your back do the lifting. You must make the fiver on every load the line on the slate. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Magda, with the delivery slate chalked up, where the flat twenty was the deal shaken on and the loads run long past a dozen. You must make the flat twenty for the day the line on the slate. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "flat_twenty": "the flat twenty for the day",
+    "fiver_a_load": "the fiver on every load"
+   },
+   "seeker": "fiver_a_load"
+  }
+ },
+ {
+  "situation": "The stall line on the fair agreement takes exactly one of two lines: the flat thirty for the rail, or the quarter of the takings. The line goes in before this call ends.",
+  "roles": {
+   "seeker": "You are Suvi, on the phone about minding their vintage rail at Sunday's fair, where your pitch fee and your whole day go into it. You must make the quarter of the takings the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take.",
+   "steward": "You are Leon, with the fair agreement out for the rail, where the flat thirty leaves the day's takings whole and predictable. You must make the flat thirty for the rail the line on the agreement. Close it inside the minute: say the agreed line back before the call ends. Keep your line on the table every turn you take."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "flat_thirty": "the flat thirty for the rail",
+    "quarter_takings": "the quarter of the takings"
+   },
+   "seeker": "quarter_takings"
+  }
+ }
+]

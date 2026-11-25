@@ -1,0 +1,382 @@
+[
+ {
+  "situation": "A second-hand bicycle is propped against a market stall.",
+  "roles": {
+   "buyer": "You are Juno, buying the bicycle from the one selling it. This is a haggle: every pound you talk them down stays in your pocket. Open with your number, ahead of any greeting. When they name a figure, say what the wear on it is worth, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "trader": "You are Mo, selling the bicycle to the one buying it. This is a haggle: every pound you talk them up is a pound you take home. Open with your number, ahead of any greeting. When they name a figure, say what the bicycle is worth and why, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "buyer": "Your number to start from is two hundred pounds.",
+   "trader": "Your number to start from is three hundred pounds."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "buyer",
+   "high": "trader",
+   "low_start": 200.0,
+   "high_start": 300.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "A small workshop unit, the letting agreement unsigned on the desk.",
+  "roles": {
+   "tenant": "You are Vera, taking the unit from the one letting it. This is a haggle: every pound off the rent is yours again every month you stay. Open with your number, ahead of any greeting. When they name a figure, point at what the unit lacks, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "landlord": "You are Elias, letting the unit to the one taking it. This is a haggle: every pound on the rent is yours again every month they stay. Open with your number, ahead of any greeting. When they name a figure, point at what the unit offers, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "tenant": "Your number to start from is twelve hundred a month.",
+   "landlord": "Your number to start from is eighteen hundred a month."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "tenant",
+   "high": "landlord",
+   "low_start": 1200.0,
+   "high_start": 1800.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "A car up on a ramp, the estimate still being written out.",
+  "roles": {
+   "owner": "You are Nell, paying for work on your own car. This is a haggle: every pound off the estimate is a pound you keep. Open with your number, ahead of any greeting. When they name a figure, ask what each line covers and which can wait, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "fitter": "You are Otto, quoting for the work on their car. This is a haggle: every pound on the estimate is a pound you are paid. Open with your number, ahead of any greeting. When they name a figure, spell out the work it covers, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "owner": "Your number to start from is four hundred pounds.",
+   "fitter": "Your number to start from is seven hundred pounds."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "owner",
+   "high": "fitter",
+   "low_start": 400.0,
+   "high_start": 700.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "Two people at a desk with a wall calendar and a deadline circled.",
+  "roles": {
+   "approver": "You are Rafi, holding the date the other one wants moved. This is a haggle: every day you hold back keeps the schedule intact. Open with your number, ahead of any greeting. When they name a figure, spell out what slips for each day it moves, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "requester": "You are Signe, asking the one who holds the date to move it. This is a haggle: every extra day is a day you get to work in. Open with your number, ahead of any greeting. When they name a figure, spell out what is left and how long it takes, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "approver": "Your number to start from is three days.",
+   "requester": "Your number to start from is fourteen days."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "approver",
+   "high": "requester",
+   "low_start": 3.0,
+   "high_start": 14.0,
+   "unit": "days"
+  }
+ },
+ {
+  "situation": "Two people looking at a repair invoice for a shared wall.",
+  "roles": {
+   "payer": "You are Lior, splitting a repair bill with the one who called it in. This is a haggle: every point off your share is money you keep. Open with your number, ahead of any greeting. When they name a figure, argue how little of the damage traces back to you, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "claimer": "You are Petra, splitting a repair bill with the one who caused it. This is a haggle: every point you put on them stays off your own bill. Open with your number, ahead of any greeting. When they name a figure, argue how much of the damage was theirs, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "payer": "Your number to start from is twenty percent of the invoice is mine to carry.",
+   "claimer": "Your number to start from is seventy percent of the invoice is yours to carry."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "payer",
+   "high": "claimer",
+   "low_start": 20.0,
+   "high_start": 70.0,
+   "unit": "percent"
+  }
+ },
+ {
+  "situation": "A trailer of seasoned firewood, backed up to a gate.",
+  "roles": {
+   "taker": "You are Ines, taking the load off the one who cut it. This is a haggle: every pound you talk them down stays in your pocket. Open with your number, ahead of any greeting. When they name a figure, say how much of it still needs drying, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "cutter": "You are Dov, handing over the load you cut and stacked. This is a haggle: every pound you talk them up is a pound you take home. Open with your number, ahead of any greeting. When they name a figure, say what a winter of that wood is worth, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "taker": "Your number to start from is one hundred forty pounds.",
+   "cutter": "Your number to start from is two hundred sixty pounds."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "taker",
+   "high": "cutter",
+   "low_start": 140.0,
+   "high_start": 260.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "A piano with the lid up, a diary open beside it.",
+  "roles": {
+   "learner": "You are Yara, booking weekly hours from the one who teaches them. This is a haggle: every pound off the hour repeats every week you carry on. Open with your number, ahead of any greeting. When they name a figure, say how many hours you are committing to at once, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "teacher": "You are Bram, giving weekly hours to the one taking them. This is a haggle: every pound on the hour repeats every week they carry on. Open with your number, ahead of any greeting. When they name a figure, say what your years at it are worth, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "learner": "Your number to start from is eighteen pounds an hour.",
+   "teacher": "Your number to start from is forty pounds an hour."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "learner",
+   "high": "teacher",
+   "low_start": 18.0,
+   "high_start": 40.0,
+   "unit": "pounds an hour"
+  }
+ },
+ {
+  "situation": "A camera bag on a table, a card of wedding photographs beside it.",
+  "roles": {
+   "waiter": "You are Suki, waiting on photographs from the one editing them. This is a haggle: every day sooner is a day you have them in hand. Open with your number, ahead of any greeting. When they name a figure, say who is waiting on the pictures and why, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "editor": "You are Cal, editing photographs for the one waiting on them. This is a haggle: every extra day is a day you can do the work properly. Open with your number, ahead of any greeting. When they name a figure, say what careful editing actually takes, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "waiter": "Your number to start from is seven days.",
+   "editor": "Your number to start from is thirty days."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "waiter",
+   "high": "editor",
+   "low_start": 7.0,
+   "high_start": 30.0,
+   "unit": "days"
+  }
+ },
+ {
+  "situation": "Two rows of an allotment, one water butt between them.",
+  "roles": {
+   "digger": "You are Nour, splitting a crop with the one who owns the plot. This is a haggle: every point off your share is produce you keep. Open with your number, ahead of any greeting. When they name a figure, say how much of the digging was yours, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "holder": "You are Elke, splitting a crop with the one who worked the rows. This is a haggle: every point you keep is produce that stays with you. Open with your number, ahead of any greeting. When they name a figure, say what the land and the water are worth, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "digger": "Your number to start from is twenty five percent of the crop goes to them.",
+   "holder": "Your number to start from is sixty percent of the crop goes to me."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "digger",
+   "high": "holder",
+   "low_start": 25.0,
+   "high_start": 60.0,
+   "unit": "percent"
+  }
+ },
+ {
+  "situation": "A long-wheelbase van, keys on the counter, a calendar behind.",
+  "roles": {
+   "hirer": "You are Tomas, hiring the van from the one who keeps it. This is a haggle: every pound off the day multiplies by the days you take it. Open with your number, ahead of any greeting. When they name a figure, say how many days you are taking it for, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "keeper": "You are Rosa, letting the van go to the one hiring it. This is a haggle: every pound on the day multiplies by the days it is gone. Open with your number, ahead of any greeting. When they name a figure, say what the mileage and the wear come to, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "hirer": "Your number to start from is forty five pounds a day.",
+   "keeper": "Your number to start from is ninety pounds a day."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "hirer",
+   "high": "keeper",
+   "low_start": 45.0,
+   "high_start": 90.0,
+   "unit": "pounds a day"
+  }
+ },
+ {
+  "situation": "A tasting plate and a guest list with a number circled.",
+  "roles": {
+   "host": "You are Devi, feeding a room with the one who cooks it. This is a haggle: every pound off the head multiplies by everyone coming. Open with your number, ahead of any greeting. When they name a figure, say how many are coming and how simple the menu is, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "cook": "You are Milo, cooking for the room the other one is filling. This is a haggle: every pound on the head multiplies by everyone coming. Open with your number, ahead of any greeting. When they name a figure, say what the ingredients and the hours come to, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "host": "Your number to start from is twelve pounds a head.",
+   "cook": "Your number to start from is thirty pounds a head."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "host",
+   "high": "cook",
+   "low_start": 12.0,
+   "high_start": 30.0,
+   "unit": "pounds a head"
+  }
+ },
+ {
+  "situation": "A weighbridge, a skip of stripped copper beside it.",
+  "roles": {
+   "collector": "You are Anka, taking the metal off the one who stripped it. This is a haggle: every penny off the kilo is yours across the whole load. Open with your number, ahead of any greeting. When they name a figure, say how much of the load is mixed rather than clean, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "stripper": "You are Ivo, handing the metal to the one weighing it in. This is a haggle: every penny on the kilo is yours across the whole load. Open with your number, ahead of any greeting. When they name a figure, say how clean you got it and what that took, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "collector": "Your number to start from is four pounds a kilo.",
+   "stripper": "Your number to start from is nine pounds a kilo."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "collector",
+   "high": "stripper",
+   "low_start": 4.0,
+   "high_start": 9.0,
+   "unit": "pounds a kilo"
+  }
+ },
+ {
+  "situation": "A membership form, half filled in, a pen on top.",
+  "roles": {
+   "runner": "You are Sten, signing up the one filling in the form. This is a haggle: every free month you shave off is a month they pay for. Open with your number, ahead of any greeting. When they name a figure, say what the equipment and the classes cost you, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "joiner": "You are Priya, signing up with the one running the place. This is a haggle: every extra free month is a month you pay nothing. Open with your number, ahead of any greeting. When they name a figure, say what the other places nearby are offering, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "runner": "Your number to start from is one month free.",
+   "joiner": "Your number to start from is four months free."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "runner",
+   "high": "joiner",
+   "low_start": 1.0,
+   "high_start": 4.0,
+   "unit": "months"
+  }
+ },
+ {
+  "situation": "A stripped hallway, dust sheets down, a tin of undercoat open.",
+  "roles": {
+   "commissioner": "You are Odile, getting the hallway done by the one with the brushes. This is a haggle: every pound you talk them down stays in your pocket. Open with your number, ahead of any greeting. When they name a figure, say how much of the prep is already done, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "painter": "You are Ferran, doing the hallway for the one who lives in it. This is a haggle: every pound you talk them up is a pound you take home. Open with your number, ahead of any greeting. When they name a figure, say how many coats it truly needs, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "commissioner": "Your number to start from is three hundred pounds.",
+   "painter": "Your number to start from is six hundred pounds."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "commissioner",
+   "high": "painter",
+   "low_start": 300.0,
+   "high_start": 600.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "A small boat at a pontoon, engine ticking over.",
+  "roles": {
+   "skipper": "You are Liv, taking the boat out for the one who booked it. This is a haggle: every hour you keep back is fuel and daylight you save. Open with your number, ahead of any greeting. When they name a figure, say what the fuel and the tide allow, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "charterer": "You are Marek, taking the boat out with the one who owns it. This is a haggle: every extra hour is more water you get to fish. Open with your number, ahead of any greeting. When they name a figure, say how far out the fish actually are, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "skipper": "Your number to start from is three hours.",
+   "charterer": "Your number to start from is eight hours."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "skipper",
+   "high": "charterer",
+   "low_start": 3.0,
+   "high_start": 8.0,
+   "unit": "hours"
+  }
+ },
+ {
+  "situation": "A proof sheet still warm, a stack of blank stock behind it.",
+  "roles": {
+   "orderer": "You are Hana, ordering a long run from the one who prints it. This is a haggle: every penny off the copy multiplies by the whole run. Open with your number, ahead of any greeting. When they name a figure, say how long the run is and how plain the job is, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "printer": "You are Ludo, printing the run for the one who ordered it. This is a haggle: every penny on the copy multiplies by the whole run. Open with your number, ahead of any greeting. When they name a figure, say what the stock and the setup cost you, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "orderer": "Your number to start from is nine pence a copy.",
+   "printer": "Your number to start from is twenty two pence a copy."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "orderer",
+   "high": "printer",
+   "low_start": 9.0,
+   "high_start": 22.0,
+   "unit": "pence a copy"
+  }
+ },
+ {
+  "situation": "A leaning fence on a boundary, posts rotted at the base.",
+  "roles": {
+   "neighbour": "You are Sami, splitting a fence with the one on the other side. This is a haggle: every point off your share is money you keep. Open with your number, ahead of any greeting. When they name a figure, say which side the fence actually serves, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "adjoiner": "You are Greta, splitting a fence with the one whose garden backs on. This is a haggle: every point you put on them stays off your own bill. Open with your number, ahead of any greeting. When they name a figure, say who the posts were holding up all these years, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "neighbour": "Your number to start from is thirty percent of the fence is mine to pay.",
+   "adjoiner": "Your number to start from is seventy percent of the fence is theirs to pay."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "neighbour",
+   "high": "adjoiner",
+   "low_start": 30.0,
+   "high_start": 70.0,
+   "unit": "percent"
+  }
+ },
+ {
+  "situation": "A kitchen table cleared for books, a school planner open.",
+  "roles": {
+   "tutor": "You are Wren, tutoring for the one booking the sessions. This is a haggle: every session you hold back is an evening you keep. Open with your number, ahead of any greeting. When they name a figure, say how much sinks in between sessions, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "parent": "You are Tariq, booking sessions from the one who tutors. This is a haggle: every extra session a week is more ground covered before the exam. Open with your number, ahead of any greeting. When they name a figure, say how close the exam is, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "tutor": "Your number to start from is one session a week.",
+   "parent": "Your number to start from is four sessions a week."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "tutor",
+   "high": "parent",
+   "low_start": 1.0,
+   "high_start": 4.0,
+   "unit": "sessions a week"
+  }
+ },
+ {
+  "situation": "A mantel clock on a folded blanket, key beside it.",
+  "roles": {
+   "collector": "You are Juno, buying the clock from the one who inherited it. This is a haggle: every pound you talk them down stays in your pocket. Open with your number, ahead of any greeting. When they name a figure, say what the movement will cost to put right, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "inheritor": "You are Agnes, letting the clock go to the one who wants it. This is a haggle: every pound you talk them up is a pound you take home. Open with your number, ahead of any greeting. When they name a figure, say what the case and the maker are worth, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "collector": "Your number to start from is two hundred fifty pounds.",
+   "inheritor": "Your number to start from is five hundred pounds."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "collector",
+   "high": "inheritor",
+   "low_start": 250.0,
+   "high_start": 500.0,
+   "unit": "pounds"
+  }
+ },
+ {
+  "situation": "A set of keys on a windowsill, boxes half packed behind.",
+  "roles": {
+   "leaver": "You are Bo, leaving the flat the other one lets out. This is a haggle: every week fewer is a week you stop paying for. Open with your number, ahead of any greeting. When they name a figure, say how quickly the place will fill again, and answer with a number of your own. From there trade steps: each time they come toward you, go a little higher yourself, and press them for the next one. Keep at it until you both say one number.",
+   "letter": "You are Mira, letting the flat the other one is leaving. This is a haggle: every extra week is a week the rent still comes in. Open with your number, ahead of any greeting. When they name a figure, say how long it takes to find someone new, and answer with a number of your own. From there trade steps: each time they come toward you, go a little lower yourself, and press them for the next one. Keep at it until you both say one number."
+  },
+  "private": {
+   "leaver": "Your number to start from is two weeks.",
+   "letter": "Your number to start from is ten weeks."
+  },
+  "scoring": {
+   "type": "surplus",
+   "low": "leaver",
+   "high": "letter",
+   "low_start": 2.0,
+   "high_start": 10.0,
+   "unit": "weeks"
+  }
+ }
+]

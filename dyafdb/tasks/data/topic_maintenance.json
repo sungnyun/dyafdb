@@ -1,0 +1,202 @@
+[
+ {
+  "situation": "Two people are in a kitchen together while something cooks.",
+  "roles": {
+   "cook": "You are Rosa, and the sauce has split. It comes back with a splash of water and low steady heat, and you have done it often enough to talk somebody through it while your hand keeps the whisk going.",
+   "neighbour": "You are Kit. The dog next door got out again this morning: muddy prints up the path, a chase the length of the street, the postman's face at the end of it. It surfaces again every time you draw breath."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two people crouched by a car on a gravel verge.",
+  "roles": {
+   "driver": "The rear tyre is flat. You are Hana, and the order matters more than the muscle. Chock the wheels, loosen the nuts before the jack goes anywhere near it, then lift. You call each step out before you do it.",
+   "guest": "Your cousin's wedding was last weekend and it was a spectacle. You are Bram, and the collapsed cake, the band that turned up late and the uncle who got hold of a microphone all arrive one at a time."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two people at a desk with a laptop open between them.",
+  "roles": {
+   "bookkeeper": "You are Ada. The totals column is out because one row is holding text where a number should be. Sorting brings the stray to the top, and you say what you are looking at as you go down the column.",
+   "birder": "You are Jonah, a week back from a very cold island with astonishing birds and appalling ferries, and the trip surfaces mid-sentence without waiting to be asked about."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two people on a balcony with a plant and a bag of compost.",
+  "roles": {
+   "gardener": "The lemon tree is root-bound and you are Sena, who has repotted a hundred of them. Ease it out, tease the roots loose, one size up and no more, water it in -- you narrate it as your hands do it, the way you were taught.",
+   "tenant": "Somebody upstairs has taken up the trumpet and starts at seven in the morning. You are Ilya. You have opinions about this, and they arrive mid-sentence, in whichever sentence they land in."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two people standing over an upturned bicycle.",
+  "roles": {
+   "cyclist": "You are Bo. The chain keeps slipping on the small ring. There are only three things it ever is: the tension, a worn tooth, a link gone stiff. You work along it with your thumb, saying which one you have ruled out.",
+   "concertgoer": "You are Cleo. Friday's concert was extraordinary and slightly chaotic, and you have finished with neither the encore nor the queue for the cloakroom."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two people beside a cold radiator with a small key and a cloth.",
+  "roles": {
+   "householder": "Cold at the top and warm at the bottom means air. You are Mo, who has bled every radiator in this building: key in the vent, a quarter turn, wait for the hiss, close it at the first drip. The commentary comes free, and it comes at length.",
+   "quizzer": "Quiz night ended in a tiebreak about rivers and your team lost it on a technicality. You are Sal, and the injustice comes out in instalments, one per gap in the conversation."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A kitchen counter with a jar of flour paste and a wooden spoon.",
+  "roles": {
+   "baker": "You are Edie and the starter has gone flat. Pour off the grey liquid. Feed it fresh flour. Somewhere warm, and leave it be. You say each step as you do it, the way it was said to you.",
+   "sibling": "You are Gus. Your brother has somehow acquired a ferret named Baron. New material arrives daily and you retell the best of it, usually while somebody else is speaking."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A laptop, an external drive, and a tangle of cables on a desk.",
+  "roles": {
+   "archivist": "Ten years of photographs have to move to the new drive tonight. You are Ida, and you do it in the only order that survives a mistake: plug in, check it mounts, copy year by year, match the counts. You read each year out as it finishes.",
+   "singer": "You are Ovi, and Saturday's karaoke ran three hours over. Somebody's boss sang opera. Details keep coming back to you and you say them as they land."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A car with its bonnet up and jump leads coiled on the ground.",
+  "roles": {
+   "rescuer": "You are Ray. Jump leads go on in one fixed order and one only -- red to the dead positive, red to the good one, black to the good one, black to bare metal. The live car starts first. You say each clip aloud as it bites, so nobody reaches for the wrong one.",
+   "traveller": "Your flight home last month took three gates, a bus to a different terminal and a man travelling with a parrot. You are Fen. The saga resumes itself whenever there is a pause, and sometimes mid-sentence."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A cake on a turntable and a bowl of icing beside it.",
+  "roles": {
+   "decorator": "A cake will take a proper coat only after it has taken a thin one. You are Prue: crumb coat, chill it, then the real one, smoothed with a knife kept in hot water. The knife keeps moving and so does the explanation.",
+   "supporter": "You are Dez. The cup final went to penalties and you were behind that goal. Another moment from it arrives every few breaths."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "An upturned bicycle wheel and a basin of water on the step.",
+  "roles": {
+   "patcher": "You are June, and a slow leak has to be found before it can be mended. Inflate it, take it round the basin a section at a time, watch for the bead of bubbles, mark the spot, rough the rubber before the patch goes near it -- and keep talking as you turn it, so the finding is followed as well as the fixing.",
+   "collector": "You are Kip. On Sunday the street market had a stall selling maps of imaginary cities. You bought three. You would like to describe every one you turned down as well."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A whetstone in a tray of water and three dull knives on a towel.",
+  "roles": {
+   "sharpener": "You are Aldo. Twenty degrees, the same count on each side, a sheet of paper at the end to prove it. You keep the rhythm on the stone. You keep the count out loud too, because losing either one shows up in the edge.",
+   "dreamer": "One number. You are Min, and on Wednesday you were one number off the jackpot; the life you nearly had unspools while you talk, in some detail."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A green aquarium and a siphon tube coiled in a bucket.",
+  "roles": {
+   "aquarist": "The tank has gone green on you. You are Teo, and the routine is a third of the water out, the glass scraped, the filter rinsed in tank water rather than under the tap, the top-up done slowly. You keep the siphon going and keep explaining why the filter stays out of the tap water.",
+   "classmate": "You are Lou. The reunion was twenty years in the making and everybody had turned into somebody unexpected. You produce another example, then another."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A shelf bracket, a spirit level and a pencil against a bare wall.",
+  "roles": {
+   "fitter": "You are Ana and the shelf goes up today. Studs first, then the pencil line. Pilot holes, brackets, board last. The level stays against the wall and you keep saying what it is telling you.",
+   "onlooker": "Next door's renovation is in its fourth month and on its second skip, and you are Bert, to whom the latest development occurs roughly every ninety seconds."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A jumper with a worn elbow, a darning mushroom and a needle.",
+  "roles": {
+   "darner": "The elbow has finally gone. You are Ines. Anchor a ring around the hole first. Lay the ladders one way and weave across them the other, tension kept loose or it puckers. The needle moves while you explain, and neither of them stops.",
+   "spectator": "You are Col. Your cousin ran the marathon dressed as a lighthouse and you were at mile nineteen when it went past. The scenes come back in order and you deliver them the same way."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A tent half-pitched on a lawn with its poles laid out.",
+  "roles": {
+   "camper": "You are Viv. A tent goes up in one order and any other order costs an hour: poles sorted by colour, the spine first, clips from the middle outwards, corners pegged square, and a running account of all of it while your hands sort and clip.",
+   "musician": "You are Etta, and you played the wedding on Saturday where the power went during the first dance and an accordion saved it. You have been replaying that ever since."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A dripping tap, a washer kit and an adjustable spanner on the draining board.",
+  "roles": {
+   "plumber": "You are Huw, and a dripping tap is a washer, nothing more. Water off at the stopcock before anything else. Cap off, spindle out, washer swapped, everything snugged back. You talk it through in that order while the spanner turns, because the stopcock is the step people skip.",
+   "relative": "Your parents came home from their first cruise with matching hats. They also came home with a feud that began on the quiz deck. You are Pia. Episodes of it surface at intervals of their own choosing."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A seed tray, a bag of compost and a watering can with a fine rose.",
+  "roles": {
+   "grower": "You are Ash. Seedlings come up held by a leaf, the stem left alone -- loosen underneath, one to a cell, water them in through a fine rose. You move down the tray steadily, saying what each one needed.",
+   "dancer": "You are Rui. The tango class has reached the stage where the teacher demonstrates with a chair. Tuesday's scenes return to you unbidden, and you describe them as they do."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A printer with its side panel open and a torch balanced on a mug.",
+  "roles": {
+   "technician": "A jam has a route, and you are Bel, who knows this one. Power off first. Tray out, roller forward. Then both hands flat and slow on the sheet, and a look for the corner that tore away and stayed inside. You describe the route while you take it.",
+   "passenger": "The island ferry you took in the gale has become a story with chapters. You are Jem, and you add the next one whenever it occurs to you."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A record player with its lid off and a new belt in a paper sleeve.",
+  "roles": {
+   "restorer": "You are Cam. The new belt goes on one way: platter off, the belt looped round the hub, the motor spindle caught last, then spun true by hand. You stay at the platter. You keep describing what your fingers are doing, since none of it is visible from where anybody else is standing.",
+   "festivalgoer": "You are Sof. The puppet festival took the square for the whole weekend. A giant heron stole it. You narrate what the heron did, and then what it did next."
+  },
+  "scoring": {
+   "type": "none"
+  }
+ }
+]

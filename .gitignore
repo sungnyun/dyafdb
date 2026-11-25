@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# recordings, labels and reports produced by the pipeline
+runs/
+
+# model weights
+models/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# misc
+*.log
+.DS_Store

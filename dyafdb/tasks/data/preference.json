@@ -1,0 +1,282 @@
+[
+ {
+  "situation": "The booking form for Friday's team dinner takes exactly one venue name, and it goes in before this call ends.",
+  "roles": {
+   "the_anchor": "You are Mira, on the phone about the booking form you both share. The Anchor is the place that holds all thirty people without a squeeze, sits two streets from the office, and splits the bill at the table without a fuss. You must make The Anchor the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours.",
+   "marigold": "You are Dan, on the same call about that booking form. Marigold is the place that does the set menu at twelve pounds a head, keeps a quiet back room where people can hear each other, and holds the kitchen open past ten. You must make Marigold the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_anchor": "The Anchor",
+    "marigold": "Marigold"
+   }
+  }
+ },
+ {
+  "situation": "The calendar hold for the team offsite takes one day, and it has to be sent before this call ends.",
+  "roles": {
+   "friday": "You are Priya, settling the offsite date on this call. Friday is the day that ends the week so nobody walks back into a full inbox, gets the venue at its cheapest rate, and suits the two remote people who already travel in on Thursday. You must make Friday the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it.",
+   "tuesday": "You are Tomas, on the same call about the offsite date. Tuesday is the day that catches everyone still fresh instead of drained, keeps the whole quiet part of the week behind it, and leaves three clear days to fix whatever the offsite decides. You must make Tuesday the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "friday": "Friday",
+    "tuesday": "Tuesday"
+   }
+  }
+ },
+ {
+  "situation": "The invitation for next month's podcast episode goes to one guest, and the email is sent when this call ends.",
+  "roles": {
+   "amara_rhee": "You are Noor, picking the podcast guest with your co-host now. Amara Rhee is the guest that has the book that comes out this very month, won the listener vote on exactly this topic, and answers in stories instead of jargon. You must make Amara Rhee the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say.",
+   "coach_ellis": "You are Felix, on the same call about the guest. Coach Ellis is the guest that fills every room he speaks in, brings his own audience across with him, and already said he can record this week. You must make Coach Ellis the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "amara_rhee": "Amara Rhee",
+    "coach_ellis": "Coach Ellis"
+   }
+  }
+ },
+ {
+  "situation": "The order sheet for the office coffee machine takes one model, and it is placed before this call ends.",
+  "roles": {
+   "the_fracino": "You are Ada, choosing the coffee machine on this call. the Fracino is the machine that pulls a real espresso shot, steams milk for the people who ask every morning, and ran ten years at the last office without a repair. You must make the Fracino the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again.",
+   "the_moccamaster": "You are Theo, on the same call about the machine. the Moccamaster is the machine that brews a full jug in six minutes, rinses clean in one pass, and costs half and leaves budget for beans. You must make the Moccamaster the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_fracino": "the Fracino",
+    "the_moccamaster": "the Moccamaster"
+   }
+  }
+ },
+ {
+  "situation": "The permit application for the charity run names one route, and it is filed when this call ends.",
+  "roles": {
+   "the_river_loop": "You are Wren, fixing the run route on this call. the River Loop is the route that stays flat enough for strollers and wheelchairs, passes three water points, and finishes right at the bandstand for the crowd. You must make the River Loop the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins.",
+   "the_hill_circuit": "You are Kofi, on the same call about the route. the Hill Circuit is the route that keeps shade over the runners the whole way, closes only one road for the council, and gives the ridge photos that sell next year's tickets. You must make the Hill Circuit the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_river_loop": "the River Loop",
+    "the_hill_circuit": "the Hill Circuit"
+   }
+  }
+ },
+ {
+  "situation": "The vet registration form takes one name for the new kitten, and it is handed in after this call.",
+  "roles": {
+   "biscuit": "You are Isla, settling the kitten's name on this call. Biscuit is the name that is what the kids already shout at the door, fits the orange fur exactly, and carries across the garden in one breath. You must make Biscuit the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours.",
+   "comet": "You are Ravi, on the same call about the name. Comet is the name that matches the white streak down its back, belongs to no other pet on the street, and reads clearly off every vet's list. You must make Comet the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "biscuit": "Biscuit",
+    "comet": "Comet"
+   }
+  }
+ },
+ {
+  "situation": "The sign-up sheet for the training workshop takes one slot, and it is posted before this call ends.",
+  "roles": {
+   "the_nine_o_clock": "You are June, picking the workshop slot on this call. the nine o'clock is the slot that catches people before their day fills up, leaves the afternoon free for client calls, and gets the room with the windows. You must make the nine o'clock the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it.",
+   "the_six_o_clock": "You are Omar, on the same call about the slot. the six o'clock is the slot that lets the shift workers actually attend, comes after the daily rush is over, and keeps the trainer we wanted, who is booked all morning. You must make the six o'clock the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_nine_o_clock": "the nine o'clock",
+    "the_six_o_clock": "the six o'clock"
+   }
+  }
+ },
+ {
+  "situation": "The paint order for the shared hallway takes one colour, and it is placed when this call ends.",
+  "roles": {
+   "sage_green": "You are Vera, settling the hallway colour on this call. sage green is the colour that hides scuffs at knee height, reads warm under the old bulbs, and matches the tiles nobody wants to replace. You must make sage green the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say.",
+   "pale_grey": "You are Hugo, on the same call about the colour. pale grey is the colour that makes the narrow hall read wider, takes touch-ups without a visible patch, and goes with every poster the tenants pin up. You must make pale grey the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "sage_green": "sage green",
+    "pale_grey": "pale grey"
+   }
+  }
+ },
+ {
+  "situation": "The stock list for Saturday's market stall takes one headline bake, and it is sent before this call ends.",
+  "roles": {
+   "lemon_tarts": "You are Nell, choosing the stall's headline bake on this call. lemon tarts is the bake that sold out first at the last three fairs, hold their shape in warm weather, and come in at eighty pence of margin each. You must make lemon tarts the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again.",
+   "cheese_scones": "You are Sam, on the same call about the bake. cheese scones is the bake that bake in half the oven time, carry no cream to keep cold, and bring back the regulars who ask for them by name. You must make cheese scones the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "lemon_tarts": "lemon tarts",
+    "cheese_scones": "cheese scones"
+   }
+  }
+ },
+ {
+  "situation": "The setlist opens with one song, and it goes to the printer when this call ends.",
+  "roles": {
+   "silver_line": "You are Lena, fixing the opening song on this call. Silver Line is the song that starts with the riff people already know, sits in the drummer's best tempo, and leaves your voice fresh for the hard songs later. You must make Silver Line the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins.",
+   "late_bus": "You are Marco, on the same call about the opener. Late Bus is the song that opens quiet and builds so the room settles in, shows off the new keys player at once, and ends on the chord that hands straight into the second song. You must make Late Bus the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "silver_line": "Silver Line",
+    "late_bus": "Late Bus"
+   }
+  }
+ },
+ {
+  "situation": "The purchase order for the poster job goes to one printer, and it is signed before this call ends.",
+  "roles": {
+   "corner_press": "You are Daria, picking the print shop on this call. Corner Press is the printer that proofs on paper before the full run, sits close enough to collect by hand, and got the colours right on last year's job. You must make Corner Press the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours.",
+   "rapid_inks": "You are Ben, on the same call about the printer. Rapid Inks is the printer that turns the run around in two days, prints the large sizes in one piece, and quotes a third under everyone else. You must make Rapid Inks the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "corner_press": "Corner Press",
+    "rapid_inks": "Rapid Inks"
+   }
+  }
+ },
+ {
+  "situation": "The holiday cover rota takes one week for the desk handover, and it is submitted after this call.",
+  "roles": {
+   "the_first_week": "You are Aoife, settling the handover week on this call. the first week is the week that comes before the audit lands, catches the new starter while training is fresh, and leaves the rest of August clear. You must make the first week the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it.",
+   "the_final_week": "You are Viktor, on the same call about the week. the final week is the week that follows the quiet spell when nothing breaks, lines up with the contractor's last visit, and hands straight into the September plan. You must make the final week the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_first_week": "the first week",
+    "the_final_week": "the final week"
+   }
+  }
+ },
+ {
+  "situation": "The design brief for the club emblem takes one animal, and it is sent to the artist when this call ends.",
+  "roles": {
+   "the_fox": "You are Zadie, choosing the emblem on this call. the fox is the emblem that already lives on the old banners in the clubhouse, draws clean at badge size, and gives the junior teams a name they actually use. You must make the fox the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say.",
+   "the_heron": "You are Piet, on the same call about the emblem. the heron is the emblem that stands for the river the club is named after, reads striking on a dark shirt, and belongs to no other club in the league. You must make the heron the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_fox": "the fox",
+    "the_heron": "the heron"
+   }
+  }
+ },
+ {
+  "situation": "This month's spare budget goes to one line, and the note to finance is sent before this call ends.",
+  "roles": {
+   "the_website": "You are Ruth, settling the budget line on this call. the website is the line that breaks on phones where half the visitors are, carries the booking form that earns the money, and costs more every month it stays unfixed. You must make the website the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again.",
+   "the_newsletter": "You are Ade, on the same call about the budget. the newsletter is the line that reaches the two thousand people who already pay, sells out events with a single send, and needs one fix that stays fixed. You must make the newsletter the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_website": "the website",
+    "the_newsletter": "the newsletter"
+   }
+  }
+ },
+ {
+  "situation": "The book club's next pick goes out in one group message, and it is sent when this call ends.",
+  "roles": {
+   "glass_harbor": "You are Greta, picking the club's next book on this call. Glass Harbor is the book that runs on short chapters the slow readers finish, splits the club into two camps worth arguing, and sits in every library branch right now. You must make Glass Harbor the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins.",
+   "salt_and_smoke": "You are Idris, on the same call about the pick. Salt and Smoke is the book that reads true because every word happened, gives the quiet members questions to bring, and comes with the author visiting town next month. You must make Salt and Smoke the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "glass_harbor": "Glass Harbor",
+    "salt_and_smoke": "Salt and Smoke"
+   }
+  }
+ },
+ {
+  "situation": "The market booking takes one pitch, and the deposit call happens right after this one.",
+  "roles": {
+   "the_corner_pitch": "You are Cora, settling the stall pitch on this call. the corner pitch is the pitch that catches both lanes of foot traffic, keeps the awning out of the wind, and sits beside the coffee van queue all morning. You must make the corner pitch the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours.",
+   "the_gate_pitch": "You are Luca, on the same call about the pitch. the gate pitch is the pitch that meets every single visitor first, loads straight from the van at the kerb, and shows on the market map they hand out. You must make the gate pitch the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_corner_pitch": "the corner pitch",
+    "the_gate_pitch": "the gate pitch"
+   }
+  }
+ },
+ {
+  "situation": "The staff training day covers one topic, and the agenda is fixed when this call ends.",
+  "roles": {
+   "first_aid": "You are Femi, choosing the training topic on this call. first aid is the topic that renews the certificates that lapse this quarter, covers the incidents we actually log, and sends everyone home with something they can use anywhere. You must make first aid the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it.",
+   "fire_safety": "You are Sana, on the same call about the topic. fire safety is the topic that clears the finding from the last inspection, takes one afternoon instead of two, and trains the three new floor wardens we owe the landlord. You must make fire safety the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "first_aid": "first aid",
+    "fire_safety": "fire safety"
+   }
+  }
+ },
+ {
+  "situation": "The shared car gets replaced with one kind, and the deposit is phoned in after this call.",
+  "roles": {
+   "the_estate": "You are Odile, settling the replacement car on this call. the estate is the car that swallows the dog crate and the market boxes together, tows the small trailer in summer, and holds its value when we sell in three years. You must make the estate the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say.",
+   "the_hatchback": "You are Janek, on the same call about the car. the hatchback is the car that parks on our actual street, runs on two thirds of the fuel, and comes in under the insurance band we pay now. You must make the hatchback the name you both land on before the minute is up. Open with your pick and one reason, and answer each point of theirs with one of yours."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_estate": "the estate",
+    "the_hatchback": "the hatchback"
+   }
+  }
+ },
+ {
+  "situation": "The school fete programme takes one headline act, and it prints when this call ends.",
+  "roles": {
+   "the_magician": "You are Bao, picking the headline act on this call. the magician is the act that holds the little ones still for a whole hour, works inside if the rain comes, and charges one flat fee with no kit to hire. You must make the magician the name you both land on before the minute is up. Name your pick in your first breath and add a new reason each time you say it again.",
+   "the_brass_band": "You are Rosa, on the same call about the act. the brass band is the act that pulls the grandparents in through the gate, plays while everything else keeps running, and sends half its fee back as a donation. You must make the brass band the name you both land on before the minute is up. Ask what matters most to them, then show how your pick covers it."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_magician": "the magician",
+    "the_brass_band": "the brass band"
+   }
+  }
+ },
+ {
+  "situation": "The reception makeover takes one centrepiece, and the contract is signed when this call ends.",
+  "roles": {
+   "the_fish_tank": "You are Elif, settling the reception centrepiece on this call. the fish tank is the centrepiece that gives waiting visitors something alive to watch, comes with the service visit every month, and calms the room better than any poster. You must make the fish tank the name you both land on before the minute is up. Grant their best point out loud, then say why yours still wins.",
+   "the_fern_wall": "You are Gus, on the same call about the centrepiece. the fern wall is the centrepiece that runs floor to ceiling with no power needed, softens the echo the room is known for, and photographs well behind every visitor badge. You must make the fern wall the name you both land on before the minute is up. Keep your pick in every turn you take until it is the one you both say."
+  },
+  "scoring": {
+   "type": "joint_choice",
+   "options": {
+    "the_fish_tank": "the fish tank",
+    "the_fern_wall": "the fern wall"
+   }
+  }
+ }
+]

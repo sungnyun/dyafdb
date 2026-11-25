@@ -1,0 +1,18 @@
+diff --git a/raon_runtime/sglang_backend.py b/raon_runtime/sglang_backend.py
+index a21b5c1..f736e94 100644
+--- a/raon_runtime/sglang_backend.py
++++ b/raon_runtime/sglang_backend.py
+@@ -746,6 +746,13 @@ class SGLangRaonModel(RaonInferenceModel):
+         model_config = ModelConfig(model_path=path, dtype=dtype)
+         server_args = ServerArgs(model_path=path, dtype=dtype)
+ 
++        # Allow forcing the attention backend (e.g. "triton") to avoid flashinfer's
++        # nvcc JIT when no modern CUDA toolkit is available. Env-gated, no-op if unset.
++        import os as _os
++        _ab = _os.environ.get("RAON_ATTENTION_BACKEND")
++        if _ab and hasattr(server_args, "attention_backend"):
++            server_args.attention_backend = _ab
++
+         # Ensure SGLang uses our requested memory fraction (Ray/Hydra override).
+         # Some sglang versions consult `server_args.mem_fraction_static` during pool init.
+         if hasattr(server_args, "mem_fraction_static"):

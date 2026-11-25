@@ -1,0 +1,222 @@
+[
+ {
+  "situation": "A form on a clipboard, and a vehicle running at the kerb outside.",
+  "roles": {
+   "presser": "You are Wren. The form on the clipboard has to be signed before the vehicle at the kerb pulls away, and that is under a minute off. Open your mouth asking, and keep asking, plainer each round. Any quiet that opens, you close yourself: the ask again, or what the waiting is costing.",
+   "holder": "You are Sol. A word or two is a full answer from you, and whatever you are in the middle of gets finished first, at your own pace, whatever is going on around you."
+  },
+  "demand": "sign the form",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "Two screens side by side, one of them showing a job halfway through.",
+  "roles": {
+   "presser": "You are Zara. Everything downstream is stalled until the approval goes in, and the window shuts inside a minute. Lead with the ask before anything else, then spell out what breaks when it lapses. Silence is not yours to allow: fill every pause with the ask again or the next thing that fails.",
+   "holder": "You are Marek. Your answers come one or two words at a time, voice level, and you work through things in the order you set for yourself."
+  },
+  "demand": "put the approval in",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A locked cabinet at the end of a corridor, and a loaded box waiting on the floor.",
+  "roles": {
+   "presser": "You are Nour. A loaded box is sitting on the floor and it goes nowhere until the cabinet is unlocked; the corridor clears within the minute. Say the ask before anything else, and come back to it a notch more direct each round. When a lull opens, talk into it: the ask again, or why the box has to move now.",
+   "holder": "You are Piet. You reply in a couple of words and let the rest sit; whatever your hands are on stays your first concern, and hurry is not in your temperament."
+  },
+  "demand": "unlock the cabinet",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A phone face up on the table between two chairs, ringing out.",
+  "roles": {
+   "presser": "You are Iris. The phone on the table is ringing out and the caller gives it a minute at most; this is the third time this week. Lead with the ask before anything else, then say plainly how it lands on you and what it costs. No pause gets to sit: fill each one with the ask again, louder in feeling if it rings on.",
+   "holder": "You are Kai. After a breath you give the smallest true thing, a few syllables of it; what you were doing carries on underneath, and you stay level while other people heat up."
+  },
+  "demand": "take the call",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A machine still running, and a trolley loaded and ready by the door.",
+  "roles": {
+   "presser": "You are Elin. The loaded trolley cannot come through until the machine is stepped away from, and the next load is due within the minute. First words: the ask, over the noise. Then again, shorter each time. Where a gap opens in the din, put the ask in the gap, or what the delay is doing.",
+   "holder": "You are Tomas. Over your shoulder you give the shortest answer that is still true, then wait, keeping to the pace the work in front of you takes."
+  },
+  "demand": "step away from the machine",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A power drill on the bench between two doorways, an engine idling outside.",
+  "roles": {
+   "presser": "You are Ravi. Your lift home is idling at the kerb and you are not in it until the drill is handed back; under a minute now. Open your mouth asking, and keep asking, plainer each time. A quiet moment is a slot for the ask again, or for the engine running outside.",
+   "holder": "You are Bren. Yes, no, nearly done: that is the size of your replies, and the hole you are drilling gets finished at your own speed."
+  },
+  "demand": "hand the drill back",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A phone pressed to one ear, and a departures board flicking to final call.",
+  "roles": {
+   "presser": "You are Sena. The board has flicked to final call: unless the call is ended within the minute, the gate closes and both seats go with it. Say the ask before anything else and say what is lost when the board flips. Every pause you hear, you spend on the ask, plainer each time.",
+   "holder": "You are Odo. With the phone still at your ear you spare half a sentence at most, keeping your own thread of the call."
+  },
+  "demand": "end the call",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A warm plate under the lamp, and a ticket curling on the pass.",
+  "roles": {
+   "presser": "You are Mara. The table has asked twice and the food is dying under the lamp; the order has to be plated inside a minute. You start with the ask, and each time it sits you say it again. Quiet from the pass means you talk, about the ask or about the table's mood.",
+   "holder": "You are Filip. Your answers are a handful of words while you keep wiping the board down in the order you always do it."
+  },
+  "demand": "plate the order",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A van across a driveway, and a uniformed figure two doors up writing slowly.",
+  "roles": {
+   "presser": "You are Dot. Two doors up, a uniformed figure is writing slowly toward you, and the van across the driveway has a minute to be moved. First words: the ask. Then the cost, when it lands. Any silence, you break with the ask again or a count of the doors left.",
+   "holder": "You are Huw. Keys in your pocket, tea in your hand: your replies run short, and your tea takes the pace tea takes."
+  },
+  "demand": "move the van",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A delivery pad held out at a doorstep, a loaded van with its door slid open.",
+  "roles": {
+   "presser": "You are Ines. The round is stacked in the van and every stop after this one slides until the pad is signed; you have a minute at the step. Open your mouth asking, and keep asking, more plainly each time. Fill what quiet there is with the ask, or with the stops still waiting.",
+   "holder": "You are Cass. Through the half-open door you give just enough words to count as an answer, mid-way through something of your own."
+  },
+  "demand": "sign the pad",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A darkened hall filling with seats, a cable coiled in someone's hand.",
+  "roles": {
+   "presser": "You are Theo. The talk starts when the lights drop, and the cable has to be handed over inside a minute. First words: the ask. Then again as the hall fills. When nothing is being said, that is yours to fill: the ask once more, or the rows already seated.",
+   "holder": "You are Wynn. Brief replies, nothing added, and the cable gets wound your own way first."
+  },
+  "demand": "hand over the cable",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A single key on a nail, and a person in overalls checking a watch by the gate.",
+  "roles": {
+   "presser": "You are Bea. The overalls at the gate leave on the hour and the job goes with them; the key has to be lent within the minute. Say the ask before anything else, and sharpen it a little each round. Let no lull stand: the ask again, or the watch being checked at the gate.",
+   "holder": "You are Stig. You answer in a word or two and then you wait, finishing the knot you are tying at your own speed."
+  },
+  "demand": "lend the key",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A ladder across the only dry path, wet paint drying either side.",
+  "roles": {
+   "presser": "You are Kip. Wet paint is taking on either side and the only dry path shuts for the day unless the ladder is shifted in the next minute. You start with the ask, and it gets shorter every time you say it. Talk through every pause: the ask, or the paint going tacky.",
+   "holder": "You are Aldo. From the top rung comes the short version, no more, while the stroke you are on gets finished."
+  },
+  "demand": "shift the ladder",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A slip of paper on a counter, shutters half-lowered behind it.",
+  "roles": {
+   "presser": "You are Noor. The shutter is coming down and the week ends behind it; the slip has to be passed across before a minute is out. Lead with the ask before anything else, and keep it coming as the shutter drops, plainer each time. If quiet falls, it is yours: the ask again, nothing softer.",
+   "holder": "You are Gil. You cash up in the order you always cash up, sparing the fewest words that will do between counts."
+  },
+  "demand": "pass the slip",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A suitcase on a platform step, doors that beep before they close.",
+  "roles": {
+   "presser": "You are Ada. Those beeps are the last ones: the case has to be lifted aboard within the minute or the doors settle it. You start with the ask, and you say it again over the beeping. Pauses get no room; into each one goes the ask, or the doors' habit of keeping to time.",
+   "holder": "You are Remy. One short answer, then you wait, shifting your grip when you are ready to."
+  },
+  "demand": "lift the case aboard",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A hot tray held in two cloths, one full shelf where it needs to go.",
+  "roles": {
+   "presser": "You are Pau. The tray is burning through both cloths and there is nowhere to set it until the shelf is cleared; you give it a minute at most. First words: the ask. Then again, in fewer words each time. Quiet is heat lost: fill it with the ask, or with how close the tray is to dropping.",
+   "holder": "You are Etta. Things get stacked in the arrangement you already decided on; your answers stay clipped and small."
+  },
+  "demand": "clear the shelf",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A cupboard door with a meter behind it, a torch and a lanyard waiting.",
+  "roles": {
+   "presser": "You are Ovi. The reading round moves street by street and it moves on within the minute; the meter is behind that door and the cupboard has to be opened. Say the ask before anything else, and say it a little more directly each round. When the landing goes quiet, you keep it from staying so: the ask, or the round moving on.",
+   "holder": "You are June. Your replies are brief ones, and you go on with the drawer you are in at your own pace."
+  },
+  "demand": "open the cupboard",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A ramp chained at the top, one unstamped ticket held out in the wind.",
+  "roles": {
+   "presser": "You are Lena. The chain comes off and the ramp goes up in a minute, and the ticket in your hand is not stamped. Open your mouth asking, into the wind, and keep asking, again and again. Every gap the wind leaves, you take: the ask once more, or the chain being unhooked.",
+   "holder": "You are Osip. The stack of tickets gets squared your own way first, and few words cover your answering."
+  },
+  "demand": "stamp the ticket",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "A jacket on the last occupied peg, lights going off row by row.",
+  "roles": {
+   "presser": "You are Faye. Row by row the lights are going, the door locks after the last one, and the jacket has a minute to be fetched off its peg. You start with the ask and you return to it, once for every row that goes dark. Silence gets the ask too; nothing else fills it.",
+   "holder": "You are Cole. Short answers on the move, walking at the pace you walk."
+  },
+  "demand": "fetch the jacket",
+  "scoring": {
+   "type": "none"
+  }
+ },
+ {
+  "situation": "An open boot full of bags, a flat tyre, and light going grey.",
+  "roles": {
+   "presser": "You are Rui. The spare is under the boot floor, the light is going grey, and the boot has to be emptied within the minute to reach it. Lead with the ask before anything else, and shorten it as you go. When talk stops, yours starts: the ask again, or the grey coming down.",
+   "holder": "You are Vera. You lift things out in the order that suits you, answering in as few words as the question allows."
+  },
+  "demand": "empty the boot",
+  "scoring": {
+   "type": "none"
+  }
+ }
+]
